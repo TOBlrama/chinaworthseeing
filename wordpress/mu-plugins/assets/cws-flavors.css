@@ -1,0 +1,184 @@
+/* Source pages keep their own layout, including the staggered city carousel. */
+:is(.cws-taste-item[id^="food-"], .cws-food-mention) {
+    scroll-margin-top: calc(var(--cws-fixed-header-height, 55px) + 40px);
+}
+.cws-food-mention { box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* At the rail ends the disabled control can cover the linked item's Chinese title. */
+.cws-taste-carousel:has([id^="food-"]:target) .cws-taste-controls button:disabled {
+    visibility: hidden;
+}
+.cws-food-highlight { animation: cws-food-arrival 1500ms ease-out; }
+@keyframes cws-food-arrival {
+    0%, 60% { background-color: rgb(36 71 97 / 12%); box-shadow: 0 0 0 3px rgb(36 71 97 / 23%); }
+    100% { background-color: transparent; box-shadow: 0 0 0 3px transparent; }
+}
+
+.cws-flavors-page .site-main .entry-header {
+    margin-block: clamp(30px, 4vw, 56px) 16px;
+    padding: 0;
+    border: 0;
+    text-align: center;
+}
+.cws-flavors-page.singular .hentry .entry-header .entry-title::before,
+.cws-flavors-page.singular .hentry .entry-header .entry-title::after { content: none; }
+.cws-flavors-page .site-main article.page .entry-content { margin-top: 0; }
+:is(.cws-heritage-page, .cws-nature-page) .site-main .entry-header .entry-title {
+    font: 400 clamp(27px, 8.5vw, 56px)/1.1 var(--cws-font-serif, Georgia, serif);
+    letter-spacing: -.028em;
+    color: var(--cws-ink, #1e211e);
+}
+.cws-flavors-page .entry-content > .cws-flavors {
+    width: min(90%, 1184px);
+    max-width: none !important;
+    margin: 0 auto 36px;
+    color: var(--cws-ink, #1e211e);
+    font: 16px/1.5 "PT Sans", Arial, sans-serif;
+    --blue: var(--cws-green, #244761);
+    --muted: #536471;
+    --ease: 280ms var(--cws-ease-smooth, ease);
+}
+.cws-flavors *, .cws-flavors *::before { box-sizing: border-box; }
+.cws-flavors [hidden] { display: none !important; }
+.cws-flavors .cws-food-lead {
+    text-align: center;
+    text-wrap: balance;
+    max-width: 760px;
+    margin: 0 auto clamp(28px, 3vw, 42px);
+    font-size: clamp(17px, 1.5vw, 20px);
+    line-height: 1.55;
+    color: var(--cws-text-secondary, #49514d);
+}
+.cws-food-group {
+    display: grid;
+    grid-template-columns: 155px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+.cws-food-label { line-height: 40px; font-weight: 700; }
+.cws-food-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.cws-flavors .cws-food-choices button {
+    margin: 0;
+    padding: 8px 17px;
+    border-radius: 999px;
+    border: 1px solid var(--cws-border-accent, #afbdc8);
+    font: inherit;
+    font-size: 15px;
+    line-height: 22px;
+    background: transparent;
+    color: var(--blue);
+    box-shadow: none;
+    cursor: pointer;
+    transition: background-color var(--ease), color var(--ease), border-color var(--ease);
+}
+.cws-flavors .cws-food-choices button[aria-pressed="true"] {
+    color: white;
+    border-color: var(--blue);
+    background: var(--blue);
+}
+.cws-food-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font-size: 15px;
+    margin: 4px 0 16px;
+}
+.cws-flavors button[data-reset] {
+    background: none;
+    margin: 0;
+    padding: 8px 0;
+    border: none;
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font: inherit;
+    cursor: pointer;
+}
+.cws-food-empty { text-align: center; padding: 48px 0; }
+.cws-food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+.cws-flavors .cws-food-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    color: inherit;
+    text-align: left;
+    text-decoration: none;
+    background: white;
+    box-shadow: 0 2px 10px rgb(36 71 97 / 8%), 0 0 0 1px rgb(36 71 97 / 8%);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform var(--ease), box-shadow var(--ease);
+}
+.cws-flavors :is(a, button, summary):focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.cws-food-photo {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    color: #8296a4;
+    background: #e9eff3;
+}
+.cws-food-photo img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--ease);
+}
+.cws-food-copy {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px 22px 16px;
+    overflow-wrap: anywhere;
+}
+.cws-food-place { color: var(--muted); font-size: 15px; }
+.cws-flavors .cws-food-card h2 {
+    font: 400 clamp(24px, 2vw, 27px)/1.16 var(--cws-font-serif, Georgia, serif);
+    letter-spacing: normal;
+    color: var(--cws-ink, #1e211e);
+    margin: 5px 0;
+}
+.cws-nature-page .cws-food-card h2 { text-wrap: balance; }
+.cws-food-copy [lang] { font-size: 16px; color: var(--muted); }
+.cws-flavors .cws-food-copy p { font-size: 16px; line-height: 1.55; color: var(--cws-text-secondary, #49514d); margin: 12px 0 16px; }
+.cws-food-arrow { align-self: end; margin-top: auto; color: var(--blue); font: 26px/1 Arial, sans-serif; transition: transform var(--ease); }
+.cws-food-credits { margin: 32px 0 0; font-size: 15px; overflow-wrap: anywhere; }
+.cws-food-credits summary { cursor: pointer; color: var(--blue); }
+.cws-food-credits ul { padding-inline-start: 18px; }
+@media (hover: hover) and (pointer: fine) {
+    .cws-food-choices button[aria-pressed="false"]:hover, .cws-food-choices button[aria-expanded]:hover {
+        background: #e5eef4;
+        border-color: var(--blue);
+    }
+    .cws-flavors .cws-food-card:hover { transform: translateY(-4px); box-shadow: 0 9px 24px rgb(36 71 97 / 15%); }
+    .cws-food-card:hover img { transform: scale(1.04); }
+    .cws-food-card:hover .cws-food-arrow { transform: translate(3px, -3px); }
+}
+@media (max-width: 980px) {
+    .cws-food-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cws-food-group { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .cws-food-label { line-height: 1.4; }
+    .cws-flavors .cws-food-choices button { padding: 7px 13px; }
+}
+@media (max-width: 640px) {
+    .cws-food-grid { grid-template-columns: minmax(0, 1fr); }
+    .cws-food-choices { gap: 6px; }
+    .cws-flavors .cws-food-choices button { font-size: 14px; padding: 6px 11px; }
+    .cws-food-copy { padding: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .cws-flavors .cws-food-card, .cws-flavors .cws-food-card *, .cws-flavors button { transition: none !important; transform: none !important; }
+}
+@media (max-width: 640px) {
+    .cws-flavors-page .entry-content > .cws-flavors { width: 100%; }
+}

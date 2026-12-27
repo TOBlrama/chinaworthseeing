@@ -121,7 +121,7 @@ $section_css = <<<'CSS'
 
 .home .cws-why-travel__eyebrow {
 	margin: 0 0 var(--cws-why-heading-gap);
-	color: var(--cws-green, #315f52);
+	color: var(--cws-green, #244761);
 	font-size: 13px;
 	font-weight: 700;
 	letter-spacing: .18em;
@@ -164,7 +164,7 @@ $section_css = <<<'CSS'
 	max-width: none !important;
 	margin: 0 !important;
 	padding: 0 !important;
-	background: #fffdf8;
+	background: #fff;
 	flex-direction: column;
 }
 
@@ -227,11 +227,11 @@ $section_css = <<<'CSS'
 
 .home .cws-why-card__title a:hover,
 .home .cws-why-card__title a:focus-visible {
-	color: var(--cws-green, #315f52);
+	color: var(--cws-green, #244761);
 }
 
 .home .cws-why-card__title a:focus-visible {
-	outline: 2px solid var(--cws-green, #315f52);
+	outline: 2px solid var(--cws-green, #244761);
 	outline-offset: 4px;
 }
 
@@ -299,6 +299,30 @@ $current_css     = (string) wp_get_custom_css();
 $content_changed = false;
 $css_changed     = false;
 
+// Replace only a known complete section. Never consume CSS appended by other scripts.
+$section_start = '/* ===== Why Travel — 2026-08-11 ===== */';
+$section_end   = '/* ===== END Why Travel — 2026-08-11 ===== */';
+$replacement   = trim( $section_css ) . "\n" . $section_end;
+$start = strpos( $current_css, $section_start );
+if ( false === $start ) {
+	$updated_css = rtrim( $current_css ) . "\n\n" . $replacement . "\n";
+} else {
+	$end = strpos( $current_css, $section_end, $start );
+	if ( false !== $end ) {
+		$length = $end + strlen( $section_end ) - $start;
+	} elseif ( substr( $current_css, $start, strlen( trim( $section_css ) ) ) === trim( $section_css ) ) {
+		// Legacy sections have no end marker: accept only the exact known block.
+		$length = strlen( trim( $section_css ) );
+	} else {
+		throw new RuntimeException( 'Existing CSS section was edited and has no end marker; review it before rerunning.' );
+	}
+	$updated_css = substr_replace( $current_css, $replacement, $start, $length );
+}
+
+if ( null === $updated_css ) {
+	throw new RuntimeException( 'Unable to prepare the Why Travel CSS update.' );
+}
+
 if ( false === strpos( $content, 'cws-brand-statement' ) ) {
 	throw new RuntimeException( 'The confirmed Brand Statement section is missing.' );
 }
@@ -317,21 +341,6 @@ if ( false === strpos( $content, 'cws-why-travel' ) ) {
 	}
 
 	$content_changed = true;
-}
-
-if ( false === strpos( $current_css, 'Why Travel — 2026-08-11' ) ) {
-	$updated_css = rtrim( $current_css ) . "\n\n" . trim( $section_css ) . "\n";
-} else {
-	$updated_css = preg_replace(
-		'/\/\* ===== Why Travel — 2026-08-11 ===== \*\/.*$/s',
-		trim( $section_css ) . "\n",
-		$current_css,
-		1
-	);
-}
-
-if ( null === $updated_css ) {
-	throw new RuntimeException( 'Unable to prepare the Why Travel CSS update.' );
 }
 
 if ( $updated_css !== $current_css ) {

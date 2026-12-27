@@ -71,15 +71,6 @@ $cities = array(
 		'alt'      => 'Moon gate and pond in a classical Suzhou garden at dusk',
 		'url'      => '/destinations/suzhou/',
 	),
-	array(
-		'name'     => 'GUANGZHOU',
-		'label'    => 'Guangzhou',
-		'slug'     => 'guangzhou',
-		'filename' => 'cws-city-guangzhou.webp',
-		'tagline'  => 'The heart of Cantonese food and southern China.',
-		'alt'      => 'Canton Tower rising above modern architecture in Guangzhou',
-		'url'      => '/destinations/guangzhou/',
-	),
 );
 
 $find_attachment = static function ( $filename ) {
@@ -211,7 +202,7 @@ $section_css = <<<'CSS'
 	margin: 0 !important;
 	padding: clamp(80px, 8vw, 120px) 0 clamp(88px, 9vw, 128px);
 	overflow: hidden;
-	background: #fffdf8;
+	background: #fff;
 	color: var(--cws-ink, #1e211e);
 }
 
@@ -243,7 +234,7 @@ $section_css = <<<'CSS'
 
 .home .cws-destinations__eyebrow {
 	margin: 0 0 18px;
-	color: var(--cws-green, #315f52);
+	color: var(--cws-green, #244761);
 	font-size: 13px;
 	font-weight: 700;
 	letter-spacing: .18em;
@@ -374,7 +365,7 @@ $section_css = <<<'CSS'
 
 .home .cws-destination-card__link {
 	margin: auto 0 0;
-	color: var(--cws-green, #315f52);
+	color: var(--cws-green, #244761);
 	font-size: 15px;
 	font-weight: 700;
 	line-height: 1.45;
@@ -382,7 +373,7 @@ $section_css = <<<'CSS'
 
 .home .cws-destination-card__link a {
 	display: inline-block;
-	border-bottom: 1px solid rgba(49, 95, 82, .36);
+	border-bottom: 1px solid rgba(36, 71, 97, .36);
 	transition: border-color 180ms ease;
 }
 
@@ -390,7 +381,7 @@ $section_css = <<<'CSS'
 .home .cws-destination-card__link a:focus-visible,
 .home .cws-destination-card__title a:hover,
 .home .cws-destination-card__title a:focus-visible {
-	color: var(--cws-green, #315f52);
+	color: var(--cws-green, #244761);
 }
 
 .home .cws-destination-card__link a:hover,

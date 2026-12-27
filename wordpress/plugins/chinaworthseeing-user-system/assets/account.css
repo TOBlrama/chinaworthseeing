@@ -1,0 +1,58 @@
+body.cws-account-page, .cws-account-page #content { background:#f8fafe }
+.cws-account-page #content { padding:0; margin:0; max-width:none; width:100% }
+.cwsu-main {
+  --blue:#244761; --line:#dce4ea; display:grid; place-items:center; min-height:72vh;
+  padding:calc(var(--cws-fixed-header-height,55px) + clamp(32px,4vw,64px)) 18px 42px;
+  color:#14283a; font:16px/1.5 "PT Sans",Arial,sans-serif;
+}
+.cwsu-main *, .cwsu-main { box-sizing:border-box }
+.cwsu-card [hidden] { display:none!important }
+.cwsu-card {
+  width:min(100%,474px); min-width:0; padding:clamp(22px,4vw,38px); border-radius:14px;
+  background:white; border:1px solid #e4eaf0; box-shadow:0 10px 35px #1935530d,0 2px 7px #19355305;
+}
+.cwsu-wide { width:min(100%,570px) }
+.cwsu-card h1,.cwsu-card h2 { font:600 38px/1.15 Georgia,serif; color:#14283a; margin:0 0 24px; letter-spacing:-.02em }
+.cwsu-card h2 { font-size:25px; margin-bottom:18px }
+.cwsu-card p,.cwsu-card form { margin:0 }
+.cwsu-card a { color:var(--blue); text-decoration:underline; text-underline-offset:3px; font-weight:600 }
+.cwsu-card label,.cwsu-card dt { font:600 16px/1.4 "PT Sans",Arial,sans-serif; display:block; margin:18px 0 6px }
+.cwsu-card input:not([type=checkbox]) {
+  display:block; width:100%; margin:0; height:48px; padding:0 13px; background:white; color:#152b3c;
+  font:inherit; border:1px solid #b9c7d3; border-radius:6px; box-shadow:none;
+}
+.cwsu-card input[readonly]:not([type=checkbox]) { background:#f7f9fb }
+.cwsu-card :focus-visible { outline:3px solid #3270a84d; outline-offset:2px; border-color:#244761 }
+.cwsu-card small { display:block; font:14px/1.4 "PT Sans",Arial,sans-serif; color:#506373; margin-top:6px }
+.cwsu-card button {
+  display:flex; width:100%; min-height:48px; align-items:center; justify-content:center; gap:10px;
+  font:600 17px/1.3 "PT Sans",Arial,sans-serif; text-transform:none; letter-spacing:0;
+  border-radius:7px; margin:23px 0 0; padding:10px; cursor:pointer; border:1px solid var(--blue);
+  background:white; color:var(--blue); box-shadow:none;
+}
+.cwsu-card button.cwsu-primary { background:var(--blue); color:white }
+.cwsu-card button:hover { background:#183349; color:white }
+.cwsu-card button:disabled { opacity:.7; cursor:wait }
+.cwsu-secret { position:relative }
+.cwsu-secret input:not([type=checkbox]) { padding-right:70px }
+.cwsu-secret button,.cwsu-secret button:hover {
+  position:absolute; width:64px; top:2px; right:2px; min-height:44px; margin:0;
+  background:transparent; color:var(--blue); border:none; font-size:15px;
+}
+.cwsu-row { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:20px 0 }
+.cwsu-card label.cwsu-check { margin:0; display:flex; align-items:center; gap:8px; font-weight:400 }
+.cwsu-check input[type=checkbox] { appearance:auto; margin:0; width:17px; height:17px; accent-color:var(--blue) }
+.cwsu-card .cwsu-switch { margin-top:22px; text-align:center }
+.cwsu-card hr { margin:28px 0; background:var(--line); border:0; height:1px }
+.cwsu-card dl { display:grid; grid-template-columns:auto 1fr; gap:14px 20px; margin:20px 0 }
+.cwsu-card dt,.cwsu-card dd { margin:0; overflow-wrap:anywhere }
+.cwsu-card p[role] { margin:0 0 20px; padding:12px 15px; background:#edf7f1; color:#17583f; border-radius:7px }
+.cwsu-card p[role=alert] { background:#fff0ef; color:#8c2420 }
+@media (max-width:480px) {
+  .cwsu-main { padding:calc(var(--cws-fixed-header-height,49px) + 24px) 14px 32px }
+  .cwsu-card h1 { font-size:32px }
+  .cwsu-card h2 { font-size:22px }
+  .cwsu-card dl { grid-template-columns:1fr; gap:6px }
+  .cwsu-card dd { margin-bottom:10px }
+  .cwsu-row,.cwsu-row label.cwsu-check { font-size:14px }
+}

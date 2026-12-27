@@ -1,0 +1,678 @@
+{
+  "year": 2027,
+  "months": {
+    "january": [
+      {
+        "id": "new-years-day",
+        "month": "january",
+        "order": 1,
+        "type": "national-festival",
+        "name": "New Year’s Day",
+        "nameChinese": "元旦",
+        "description": "New Year’s Day opens the Gregorian year with a public holiday across China. The mood is especially festive in northern cities, where winter attractions are already in full swing. In Harbin, for instance, New Year visitors have gathered among illuminated ice buildings to see in the year, turning a midwinter evening into a shared celebration.\n\nIf you’re travelling over the break, look up the city’s official countdown programme before heading out. Choose one event and give yourself time to enjoy it, as getting between popular venues can take longer on a holiday evening.",
+        "image": "cws-festival-photo-new-years-day",
+        "imageCaption": "New Year’s Day",
+        "location": "Across China",
+        "dateType": "fixed",
+        "dateDisplay": "1 January each year",
+        "lunarDate": null,
+        "startDate": "2027-01-01",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "https://www.hlj.gov.cn/hlj/c107858/202601/c00_31902081.shtml"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "New Year’s Eve fireworks over Victoria Harbour at Hong Kong’s 2013 countdown",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:New_Year_New_World_Hong_Kong_Countdown_Celebrations.jpg",
+          "title": "New Year New World Hong Kong Countdown Celebrations.jpg",
+          "artist": "RecofHD",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      },
+      {
+        "id": "harbin-ice-and-snow-festival",
+        "month": "january",
+        "order": 2,
+        "type": "local-event",
+        "name": "Harbin International Ice and Snow Festival",
+        "nameChinese": "中国·哈尔滨国际冰雪节",
+        "description": "Harbin’s ice festival turns the long northeastern winter into a season for sculpture. The scale is clearest at Ice and Snow World, where blocks of ice become towers and archways large enough to walk among. Arrive as the light fades to see the translucent walls begin to glow from within.\n\nThe festival programme also includes carving competitions and snow sculptures at Sun Island, which are easiest to appreciate in daylight. Give the two sites separate visits so you can take your time. For the January opening, dress for an evening outdoors and check each venue’s hours and admission arrangements in advance.",
+        "image": "cws-festival-photo-harbin-ice-and-snow-festival",
+        "imageCaption": "Harbin International Ice and Snow Festival",
+        "location": "Harbin, Heilongjiang",
+        "dateType": "annual",
+        "dateDisplay": "Opens 5 January 2027",
+        "lunarDate": null,
+        "startDate": "2027-01-05",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.hlj.gov.cn/hlj/c107858/202610/c00_31990058.shtml",
+          "https://www.hlj.gov.cn/hlj/c111008qke/202611/c00_31992532.shtml"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "Coloured ice sculptures and a locomotive carved from ice at Harbin Ice and Snow World",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Harbin_Ice_%26_Snow_Festival_2026.jpg",
+          "title": "Harbin Ice & Snow Festival 2026.jpg",
+          "artist": "Garosio33",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Converted to WebP for display."
+        }
+      }
+    ],
+    "february": [
+      {
+        "id": "chinese-new-year",
+        "month": "february",
+        "order": 1,
+        "type": "national-festival",
+        "name": "Chinese New Year",
+        "nameChinese": "春节",
+        "description": "Spring Festival begins with the first day of the lunar year, though preparations start well before it. Families return home for a reunion meal on New Year’s Eve, and red couplets appear either side of doorways. The festival feels different from city to city, but the care taken with food, decorations and greetings is a thread you’ll notice throughout the country.\n\nFor a public celebration, check the local programme for a temple fair, lantern display or traditional performance. Allow a little flexibility around the reunion evening, when some family-run businesses close, and reserve long-distance transport early if you plan to travel during the holiday.",
+        "image": "cws-festival-photo-chinese-new-year",
+        "imageCaption": "Chinese New Year",
+        "location": "Across China",
+        "dateType": "lunar",
+        "dateDisplay": "First day of the first lunar month (6 February 2027)",
+        "lunarDate": "First day of the first lunar month",
+        "startDate": "2027-02-06",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+          "https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-traditional-new-year-02126",
+          "https://www.mct.gov.cn/preview/whzx/whyw/202502/t20250205_958229.htm"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "Shoppers under red lanterns at Beijing’s Changdian Temple Fair during Chinese New Year",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Liulichang_East_St_during_Changdian_Temple_Fair_(20240210144753).jpg",
+          "title": "Liulichang East St during Changdian Temple Fair (20240210144753).jpg",
+          "artist": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      },
+      {
+        "id": "guangzhou-spring-festival-flower-fairs",
+        "month": "february",
+        "order": 2,
+        "type": "local-event",
+        "name": "Guangzhou Spring Festival Flower Fairs",
+        "nameChinese": "广州迎春花市",
+        "description": "In Guangzhou, choosing flowers for the lunar new year is part of preparing the home for the weeks ahead. In the days before the celebration, district streets fill with stalls selling bright chrysanthemums, orchids and little kumquat trees. Walking the market with local families offers a close look at a Cantonese custom and the colours and scents people associate with the start of spring.\n\nPast fairs have included festive decorations and handicraft stalls alongside the flowers. Choose a district and check its published dates, as each market sets its own hours. An afternoon visit gives you time to browse before the evening crowds arrive.",
+        "image": "cws-festival-photo-guangzhou-spring-festival-flower-fairs",
+        "imageCaption": "Guangzhou Spring Festival Flower Fairs",
+        "location": "Guangzhou, Guangdong",
+        "dateType": "annual",
+        "dateDisplay": "In the days before Chinese New Year, usually in January or February. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.lw.gov.cn/ywb/zx/content/mpost_10658611.html",
+          "https://www.eguangzhou.gov.cn/gzlatest/content/post_40405.html"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Pink and yellow flowers on a stall at Guangzhou’s Spring Festival flower fair",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:CNY_Fair_Canton_2010.jpg",
+          "title": "CNY Fair Canton 2010.jpg",
+          "artist": "Yuyu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "Converted to WebP for display."
+        }
+      }
+    ],
+    "march": [
+      {
+        "id": "wuxi-yuantouzhu-cherry-blossom-festival",
+        "month": "march",
+        "order": 1,
+        "type": "local-event",
+        "name": "Wuxi Yuantouzhu Cherry Blossom Festival",
+        "nameChinese": "太湖鼋头渚樱花节",
+        "description": "At the Yuantouzhu peninsula, the arrival of cherry blossom gives Wuxi a reason to gather on the shore of Lake Tai. Pale flowers hang over the paths, and views of the lake open up between the trees. The festival runs through several stages of the flowering season, when early and later varieties come into bloom in turn.\n\nRecent editions have included illuminated evening openings and special festival installations. Check the current programme separately from the flowering forecast, since the displays and the peak bloom follow different schedules. A weekday morning leaves more room to wander the lakeside paths at your own pace.",
+        "image": "cws-festival-photo-wuxi-yuantouzhu-cherry-blossom-festival",
+        "imageCaption": "Wuxi Yuantouzhu Cherry Blossom Festival",
+        "location": "Yuantouzhu, Wuxi, Jiangsu",
+        "dateType": "annual",
+        "dateDisplay": "Usually from March into April. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://en.wuxi.gov.cn/2026-02/27/c_1162629.htm",
+          "https://en.wuxi.gov.cn/2024-03/13/c_970743.htm"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Visitors among cherry trees in bloom at Yuantouzhu’s Cherry Blossom Valley in Wuxi",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Cherry_Blossom_Valley,_Yuantouzhu.jpg",
+          "title": "Cherry Blossom Valley, Yuantouzhu.jpg",
+          "artist": "Huanokinhejo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      }
+    ],
+    "april": [
+      {
+        "id": "qingming-festival",
+        "month": "april",
+        "order": 1,
+        "type": "national-festival",
+        "name": "Qingming Festival",
+        "nameChinese": "清明节",
+        "description": "Qingming comes in early spring, when families tidy the graves of their ancestors and bring offerings in remembrance. Its name is also that of a solar term associated with clear weather and fresh growth. Public parks and riverside paths come alive with spring outings, a companion custom that gives the holiday a quieter rhythm.\n\nTake a walk in a garden or, around Shanghai and elsewhere in Jiangnan, look for qingtuan, green glutinous rice cakes often filled with sweet bean paste. If you pass a family observing the day, give them space and put your camera away.",
+        "image": "cws-festival-photo-qingming-festival",
+        "imageCaption": "Qingming Festival",
+        "location": "Across China",
+        "dateType": "solar-term",
+        "dateDisplay": "At the Qingming solar term in early April (5 April 2027)",
+        "lunarDate": null,
+        "startDate": "2027-04-05",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+          "https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260403/39ae207f71e64c479638651f9c03a8a3.html",
+          "https://english.shanghai.gov.cn/en-LearnChinese/20250403/a487a8e438384e29af4b49a6d272d7cb.html",
+          "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260402/aa840c4f9bc742478a5e00f6e8203588.html"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "Women preparing green qingtuan rice cakes on Qingming in China",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Making_Qingtuan_in_China,_20190405.jpg",
+          "title": "Making Qingtuan in China, 20190405.jpg",
+          "artist": "Yuyou80",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      },
+      {
+        "id": "luoyang-peony-culture-festival",
+        "month": "april",
+        "order": 2,
+        "type": "local-event",
+        "name": "China Luoyang Peony Culture Festival",
+        "nameChinese": "中国洛阳牡丹文化节",
+        "description": "Peonies have long been cultivated in Luoyang, whose association with the flower is bound up with its history as an imperial capital. During the festival, gardens bring together varieties that differ as much in form as in colour. You can see a single layer of petals on one plant and deep, ruffled blooms on the next.\n\nChoose a garden according to the latest flowering reports, as individual varieties open at different times. Previous editions have also staged performances and encounters with Tang-inspired costume. If the flowers are your priority, visit a garden early and leave time for a cultural event later in the day.",
+        "image": "cws-festival-photo-luoyang-peony-culture-festival",
+        "imageCaption": "China Luoyang Peony Culture Festival",
+        "location": "Luoyang, Henan",
+        "dateType": "annual",
+        "dateDisplay": "Typically held in April. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://english.henan.gov.cn/2026/04-08/3341139.html",
+          "https://www.cits.net/china-travel-news/43rd-luoyang-peony-culture-festival-to-kick-off-on-april-1.html"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Pink peonies in flower at Wangcheng Park in Luoyang",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:%E7%89%A1%E4%B8%B9-%E6%A1%83%E8%8A%B1%E6%BB%BF%E5%9C%92_Paeonia_suffruticosa_%27Peach-Flower-filled_Garden%27_-%E6%B4%9B%E9%99%BD%E7%8E%8B%E5%9F%8E%E5%85%AC%E5%9C%92_Luoyang,_China-_(12452316823).jpg",
+          "title": "牡丹-桃花滿園 Paeonia suffruticosa 'Peach-Flower-filled Garden' -洛陽王城公園 Luoyang, China- (12452316823).jpg",
+          "artist": "阿橋 HQ",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      }
+    ],
+    "may": [
+      {
+        "id": "labour-day",
+        "month": "may",
+        "order": 1,
+        "type": "national-festival",
+        "name": "Labour Day",
+        "nameChinese": "劳动节",
+        "description": "International Workers’ Day is a spring public holiday and one of the busiest periods for travel within China. Many families use the break to take a short trip, and towns put on their own cultural programmes. In Suzhou, recent May holidays have coincided with performances connected to the city’s Jiangnan arts festival.\n\nIf you’d like to join in, choose one locally advertised performance or exhibition and build the day around it. Popular gardens and train routes can fill quickly, so arrange transport and any timed tickets as soon as bookings open. An overnight stay gives you the option of exploring again after the day visitors leave.",
+        "image": "cws-festival-photo-labour-day",
+        "imageCaption": "Labour Day",
+        "location": "Across China",
+        "dateType": "fixed",
+        "dateDisplay": "1 May each year (public holiday 1–5 May 2027)",
+        "lunarDate": null,
+        "startDate": "2027-05-01",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "https://english.scio.gov.cn/pressroom/2026-05/08/content_118482286.html",
+          "https://english.suzhou.gov.cn/szsenglish/News/202605/acaaf1febf014de1b9d4a4ee7ec5adf3.shtml"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "The musical fountain in Shanghai’s People’s Square on the evening of Labour Day, 1 May 2025",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Shanghai_People%27s_Square-Musical_fountain-20250501-001.jpg",
+          "title": "Shanghai People's Square-Musical fountain-20250501-001.jpg",
+          "artist": "纳瓦拉的亨利",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      },
+      {
+        "id": "kunming-jacaranda-arts-festival",
+        "month": "may",
+        "order": 2,
+        "type": "local-event",
+        "name": "Kunming Jacaranda Culture and Arts Festival",
+        "nameChinese": "昆明五华蓝花楹文化艺术节",
+        "description": "In Wuhua district, jacarandas overhang Jiaochang Middle Road, their violet flowers turning an ordinary Kunming street into a spring meeting place. The district has held a culture and arts festival around the flowering season since 2019. The programme brings local food, music and crafts into the neighbourhood beneath the trees.\n\nRecent editions have brought Yunnan bands to outdoor stages and set up stalls for local fruit and handmade goods. Check the festival schedule for the day you’re in town and allow time to walk the avenue between events. Flowering can be earlier or later than the published programme suggests.",
+        "image": "cws-festival-photo-kunming-jacaranda-arts-festival",
+        "imageCaption": "Kunming Jacaranda Culture and Arts Festival",
+        "location": "Wuhua District, Kunming, Yunnan",
+        "dateType": "annual",
+        "dateDisplay": "Usually around late April and May. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.ynxc.gov.cn/html/2026/whxdfocus_0529/3034320.html",
+          "https://www.kunming.cn/news/c/2026-04-30/14037502.shtml"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Jacaranda canopies in bloom along Jiaochang Middle Road in Kunming",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E5%B8%82%E6%95%99%E5%9C%BA%E4%B8%AD%E8%B7%AF%E8%93%9D%E8%8A%B1%E6%A5%B9_-_%E8%88%AA%E6%8B%8D_-_2025-05-17_17.jpg",
+          "title": "昆明市教场中路蓝花楹 - 航拍 - 2025-05-17 17.jpg",
+          "artist": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      }
+    ],
+    "june": [
+      {
+        "id": "dragon-boat-festival",
+        "month": "june",
+        "order": 1,
+        "type": "national-festival",
+        "name": "Dragon Boat Festival",
+        "nameChinese": "端午节",
+        "description": "On the fifth day of the fifth lunar month, the sound of a drum carries across rivers and lakes as dragon boat crews paddle in step. The stories associated with the festival vary across China. One of the best known remembers the poet Qu Yuan, while individual communities keep their own traditions of remembrance and racing.\n\nTo watch, look for a race with a public riverside viewing area and check the start time with the organisers. Try zongzi, parcels of sticky rice wrapped in leaves, and ask what’s inside. Fillings are regional and run from red bean or dates to seasoned pork.",
+        "image": "cws-festival-photo-dragon-boat-festival",
+        "imageCaption": "Dragon Boat Festival",
+        "location": "Across China",
+        "dateType": "lunar",
+        "dateDisplay": "Fifth day of the fifth lunar month (9 June 2027)",
+        "lunarDate": "Fifth day of the fifth lunar month",
+        "startDate": "2027-06-09",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+          "https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "https://ich.unesco.org/en/RL/dragon-boat-festival-00225"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "Decorated dragon boats passing through the Dragon Gate at the Dragon Boat Festival in Ronggui, Guangdong",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Dragon_Boat_Festival_in_Haiwei,_Ronggui,_2011.jpg",
+          "title": "Dragon Boat Festival in Haiwei, Ronggui, 2011.jpg",
+          "artist": "Caiguanhao",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      },
+      {
+        "id": "huocheng-lavender-cultural-tourism-festival",
+        "month": "june",
+        "order": 2,
+        "type": "local-event",
+        "name": "Huocheng Lavender Cultural Tourism Festival",
+        "nameChinese": "霍城县薰衣草文化旅游节",
+        "description": "Huocheng’s lavender celebration is rooted in agriculture in the Ili Valley, west of Yining. The county has held a June event around the crop since 2011. In villages such as Sigong, rows of lavender meet the foothills, and the event gives growers a chance to show what they make from the flowers.\n\nPast programmes have brought cultural performances to the villages and drawn visitors to farms and lavender stalls. Set aside time for both the public programme and a visit to a grower or distillery if one is open. Confirm the venue and flowering conditions before making the trip from Yining.",
+        "image": "cws-festival-photo-huocheng-lavender-cultural-tourism-festival",
+        "imageCaption": "Huocheng Lavender Cultural Tourism Festival",
+        "location": "Huocheng County, near Yining, Xinjiang",
+        "dateType": "annual",
+        "dateDisplay": "Typically held in June. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.xjyl.gov.cn/xjylz/c112876/202409/05989fa7ad5145eeb8fc022775bd5b15.shtml",
+          "https://www.xjhc.gov.cn/xjhc/xycwhzt/xyc.shtml",
+          "https://nynct.xinjiang.gov.cn/xjnynct/c113577/202607/50cc11814c7c4eaaa2d54dc8601fa793.shtml"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Rows of flowering lavender beneath a blue sky in the Ili Valley",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E7%8A%81%E8%96%B0%E8%A1%A3%E8%8D%89%E5%9B%AD_-_panoramio.jpg",
+          "title": "伊犁薰衣草园 - panoramio.jpg",
+          "artist": "Benjamin W.",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "Converted to WebP for display."
+        }
+      }
+    ],
+    "july": [
+      {
+        "id": "tour-of-magnificent-qinghai",
+        "month": "july",
+        "order": 1,
+        "type": "local-event",
+        "name": "Tour of Magnificent Qinghai",
+        "nameChinese": "环大美青海国际公路自行车赛",
+        "description": "In July, Qinghai hosts an international stage race across the high plateau. Teams earn their time through climbs and long exposed stretches, while towns along the route gather at the roadside. Recent editions have opened in Xining and taken riders into the wide landscapes around Qinghai Lake.\n\nOnce the stage routes are published, pick a town or a finish where you can settle in before the riders arrive. A city circuit has the appeal of seeing the bunch more than once if it features in the programme. Check temporary road closures before planning a transfer or hiring a driver on race day.",
+        "image": null,
+        "imageCaption": "Tour of Magnificent Qinghai",
+        "location": "Xining and the race route across Qinghai",
+        "dateType": "annual",
+        "dateDisplay": "10–17 July 2027 (UCI calendar). Stage routes to be confirmed.",
+        "lunarDate": null,
+        "startDate": "2027-07-10",
+        "endDate": "2027-07-17",
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.uci.org/competition-details/2027/ROA/80115",
+          "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c29725097/content.html",
+          "https://www.qhrd.gov.cn/gzdt/qhyw/202607/t20260713_233617.html",
+          "https://huangzhong.gov.cn/html/zwgg/9489.html"
+        ],
+        "verificationStatus": "date-confirmed"
+      }
+    ],
+    "august": [
+      {
+        "id": "qixi-festival",
+        "month": "august",
+        "order": 1,
+        "type": "national-festival",
+        "name": "Qixi Festival",
+        "nameChinese": "七夕节",
+        "description": "Qixi takes its name from the evening of the seventh day of the seventh lunar month. In the story behind it, the Cowherd and the Weaver Girl, separated by the Milky Way, meet once a year on a bridge of magpies. The older tradition of qiqiao, or asking for skill, reflects the Weaver Girl’s talent and gives the day a connection to sewing and other crafts.\n\nLook for workshops or museum programmes that explain the local customs. Where it’s made, try qiaoguo, a festival pastry shaped or prepared in ways that vary by region.",
+        "image": "cws-festival-photo-qixi-festival",
+        "imageCaption": "Qixi Festival",
+        "location": "Across China",
+        "dateType": "lunar",
+        "dateDisplay": "Seventh day of the seventh lunar month (8 August 2027)",
+        "lunarDate": "Seventh day of the seventh lunar month",
+        "startDate": "2027-08-08",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+          "https://wlt.hubei.gov.cn/hbsfwzwhycw/mtgz/xwdt/202508/t20250829_5758589.shtml"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "Rows of silver-thread salt-and-pepper qiaoguo pastries",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Silver_salt_and_pepper_mooncake_qiaoguo.jpg",
+          "title": "Silver salt and pepper mooncake qiaoguo.jpg",
+          "artist": "Fumikas Sagisavas",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      },
+      {
+        "id": "enshi-tujia-daughters-festival",
+        "month": "august",
+        "order": 2,
+        "type": "local-event",
+        "name": "Enshi Tujia Daughters’ Festival",
+        "nameChinese": "恩施土家女儿会",
+        "description": "The Daughters’ Festival recalls a Tujia courtship tradition from the villages around Enshi. Young people met at markets, where songs sung in reply to one another gave them a way to talk and choose a partner. The festival is now staged at multiple locations, and the settings range from villages close to its origins to festival venues in Enshi city.\n\nRecent programmes have recreated stages of a Tujia wedding, from the arrival of the bridal party to songs performed before the bride leaves home. Check which venue is hosting the events that interest you, as timings and formats differ from site to site.",
+        "image": "cws-festival-photo-enshi-tujia-daughters-festival",
+        "imageCaption": "Enshi Tujia Daughters’ Festival",
+        "location": "Enshi, Hubei",
+        "dateType": "annual",
+        "dateDisplay": "Often held around August. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://wlt.hubei.gov.cn/bmdt/szyw/es/202608/t20260817_5996085.shtml",
+          "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hb_9777/202408/t20240823_954842.html",
+          "https://www.xinhuanet.com/ci/20250908/b1385c60ae3e469dbb915c19354216e8/c.html"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Folk performers in festival costume at Tujia Girls’ Town in Enshi",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:%E6%81%A9%E6%96%BD_%E5%9C%9F%E5%AE%B6%E5%A5%B3%E5%84%BF%E5%9F%8E%E4%B9%8B%E6%B0%91%E4%BF%97%E8%A1%A8%E6%BC%94_01.jpg",
+          "title": "恩施 土家女儿城之民俗表演 01.jpg",
+          "artist": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      }
+    ],
+    "september": [
+      {
+        "id": "mid-autumn-festival",
+        "month": "september",
+        "order": 1,
+        "type": "national-festival",
+        "name": "Mid-Autumn Festival",
+        "nameChinese": "中秋节",
+        "description": "Mid-Autumn is a time to gather with family and look for the full moon. Mooncakes are exchanged as gifts and shared in small slices. Their round shape evokes reunion, while their fillings and pastry vary from one city to the next. In some places, lanterns and evening walks draw the celebration outdoors.\n\nA neighbourhood bakery is a good place to try regional versions. Choose a flaky, savoury Suzhou-style mooncake or a Cantonese one with lotus seed paste, then look for an open riverside walk where people gather after dinner. Check the local programme if you’d like to visit a public lantern display.",
+        "image": "cws-festival-photo-mid-autumn-festival",
+        "imageCaption": "Mid-Autumn Festival",
+        "location": "Across China",
+        "dateType": "lunar",
+        "dateDisplay": "Fifteenth day of the eighth lunar month (15 September 2027)",
+        "lunarDate": "Fifteenth day of the eighth lunar month",
+        "startDate": "2027-09-15",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+          "https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240917/34f89edd003044d8adcdd704bf2e11bf.html",
+          "https://english.shanghai.gov.cn/en-TrendyStores/20260923/f3b32eb4befc46c09171b5590e3aab52.html"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "A lotus-seed mooncake cut open to show the salted egg yolk filling",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Egg_Yolk_and_Lotus_Seed_Mooncake.jpg",
+          "title": "Egg Yolk and Lotus Seed Mooncake.jpg",
+          "artist": "Fumikas Sagisavas",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Converted to WebP for display."
+        }
+      }
+    ],
+    "october": [
+      {
+        "id": "national-day",
+        "month": "october",
+        "order": 1,
+        "type": "national-festival",
+        "name": "National Day",
+        "nameChinese": "国庆节",
+        "description": "National Day marks the founding of the People’s Republic of China on 1 October 1949. In early October, flags and seasonal flower displays appear in many public spaces. The week-long holiday is also a major time for domestic travel, so stations and popular sights take on the bustle of families on the move.\n\nLook for the cultural programme put together by the city where you’re staying. Museums and arts venues may offer holiday exhibitions or performances, each with its own booking arrangements. Plan longer journeys early and allow extra time between trains, especially at the start and end of the break.",
+        "image": "cws-festival-photo-national-day",
+        "imageCaption": "National Day",
+        "location": "Across China",
+        "dateType": "fixed",
+        "dateDisplay": "1 October each year (public holiday 1–7 October 2027)",
+        "lunarDate": null,
+        "startDate": "2027-10-01",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "https://english.www.gov.cn/archive/china_abc/2014/08/27/content_281474983873427.htm",
+          "https://english.www.gov.cn/news/202609/22/content_WS6ab22197c6d00ca5f9a0d4fc.html"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "The 75th National Day flower basket and flower beds in Tiananmen Square, Beijing",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Flower_basket_at_Tiananmen_Square_(20241001120425).jpg",
+          "title": "Flower basket at Tiananmen Square (20241001120425).jpg",
+          "artist": "HoweyYuan",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      },
+      {
+        "id": "fragrant-hills-red-leaf-festival",
+        "month": "october",
+        "order": 2,
+        "type": "local-event",
+        "name": "Fragrant Hills Red Leaf Festival",
+        "nameChinese": "北京香山红叶节",
+        "description": "The slopes of Fragrant Hills Park in western Beijing are known for their autumn colour, particularly the smoke trees that turn from green to crimson. The Red Leaf Festival brings cultural events into the park while the display develops, giving visitors a reason to linger among the old buildings and wooded paths.\n\nPast programmes have included traditional music, markets and open-air film screenings. Check which events are running on your day and look at the park’s foliage updates, as the colour usually spreads at different speeds across the slopes. An early weekday visit lets you enjoy the paths before they get busy.",
+        "image": "cws-festival-photo-fragrant-hills-red-leaf-festival",
+        "imageCaption": "Fragrant Hills Red Leaf Festival",
+        "location": "Fragrant Hills Park, Beijing",
+        "dateType": "annual",
+        "dateDisplay": "Usually opens in mid-October. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://english.beijing.gov.cn/travellinginbeijing/routes/202610/t20261019_4908289.html",
+          "https://english.beijing.gov.cn/latest/news/202510/t20251017_4229490.html"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Red autumn foliage spreading across the wooded hillsides of Fragrant Hills Park in Beijing",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%EF%BC%8C%E9%A6%99%E5%B1%B1%E7%BA%A2%E5%8F%B6_-_panoramio.jpg",
+          "title": "北京，香山红叶 - panoramio.jpg",
+          "artist": "zengsx",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      }
+    ],
+    "november": [
+      {
+        "id": "qixia-mountain-red-maple-arts-festival",
+        "month": "november",
+        "order": 1,
+        "type": "local-event",
+        "name": "Qixia Mountain Red Maple Arts Festival",
+        "nameChinese": "栖霞山红枫艺术节",
+        "description": "Autumn on Qixia Mountain pairs wooded slopes with an arts programme in the park and in Qixia Ancient Town at its foot. The surrounding trees take on different shades of red as the season moves towards November. At the same time, performances in the town offer a way into the region’s theatre traditions.\n\nRecent programmes have included short scenes staged outdoors, music and performances of Chinese opera. Previous November dates have featured repertory productions. Check the current schedule before choosing your day, particularly if you’d like to catch a specific opera, and leave enough daylight for a walk on the mountain.",
+        "image": "cws-festival-photo-qixia-mountain-red-maple-arts-festival",
+        "imageCaption": "Qixia Mountain Red Maple Arts Festival",
+        "location": "Qixia Mountain and Qixia Ancient Town, Nanjing, Jiangsu",
+        "dateType": "annual",
+        "dateDisplay": "Typically runs from October into November. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.njqxq.gov.cn/qxzx/zwyw/202610/t20261019_6021444.html",
+          "https://www.njqxq.gov.cn/ssqx/qxqz/202507/P020261023523633227518.pdf#page=170",
+          "https://jsgd.jiangsu.gov.cn/art/2026/10/26/art_69984_11847898.html"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Red maple leaves at Qixia Temple on Qixia Mountain in Nanjing",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:Qixia_Mountain_Autumn.jpg",
+          "title": "Qixia Mountain Autumn.jpg",
+          "artist": "Haha169",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      }
+    ],
+    "december": [
+      {
+        "id": "winter-solstice",
+        "month": "december",
+        "order": 1,
+        "type": "national-festival",
+        "name": "Winter Solstice",
+        "nameChinese": "冬至",
+        "description": "Dongzhi, the winter solstice, marks the shortest day of the year and the point after which daylight begins to lengthen. In China it is one of the twenty-four solar terms and an occasion for a seasonal meal. The food differs around the country. Dumplings are familiar in the north, while sweet glutinous rice balls called tangyuan appear in many southern communities.\n\nIf you’re travelling at this time, ask a local restaurant about its winter-solstice dishes or check for a dumpling-making session. These small gatherings give you a sense of how a date in the agricultural calendar continues to shape ordinary family life.",
+        "image": "cws-festival-photo-winter-solstice",
+        "imageCaption": "Winter Solstice",
+        "location": "Across China",
+        "dateType": "solar-term",
+        "dateDisplay": "At the winter solstice (22 December 2027)",
+        "lunarDate": null,
+        "startDate": "2027-12-22",
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+          "https://english.www.gov.cn/news/topnews/202212/22/content_WS63a4154fc6d0a757729e4af1.html",
+          "https://english.scio.gov.cn/chinavoices/2025-12/19/content_118236464.html"
+        ],
+        "verificationStatus": "date-confirmed",
+        "imageAlt": "Pink and white tangyuan prepared for the winter solstice",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:%E6%B1%A4%E5%9C%86_Cooked_Tang_Yuan_(329781165).jpg",
+          "title": "汤圆 Cooked Tang Yuan (329781165).jpg",
+          "artist": "Alpha from Melbourne, Australia",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "changes": "Converted to WebP for display."
+        }
+      },
+      {
+        "id": "jilin-rime-ice-and-snow-festival",
+        "month": "december",
+        "order": 2,
+        "type": "local-event",
+        "name": "Jilin Rime Ice and Snow Festival",
+        "nameChinese": "吉林雾凇冰雪节",
+        "description": "Jilin’s winter festival takes its name from the rime that collects along the Songhua River. On suitable mornings, moisture freezes onto branches and leaves the riverside trees silver-white. The wider festival, which has recently opened in November and continued into the winter, brings themed events to different parts of the city.\n\nCheck the city’s programme for December activities. Previous winter seasons have included museum sessions and hands-on heritage demonstrations. If you’d like to see rime as well, keep a morning flexible and ask locally which stretch of the river has the best conditions. Rime depends on the weather and can disappear as the air warms.",
+        "image": "cws-festival-photo-jilin-rime-ice-and-snow-festival",
+        "imageCaption": "Jilin Rime Ice and Snow Festival",
+        "location": "Jilin City, Jilin",
+        "dateType": "annual",
+        "dateDisplay": "Usually opens in late November, with winter events in December. 2027 dates to be confirmed.",
+        "lunarDate": null,
+        "startDate": null,
+        "endDate": null,
+        "year": 2027,
+        "sourceUrls": [
+          "https://whhlyt.jl.gov.cn/stdt/202611/t20261130_9753039.html",
+          "https://www.gojilin.gov.cn/2026/11/30/c_15047.htm",
+          "https://www.jl.gov.cn/yaowen/202512/t20251208_3516825.html",
+          "https://www.jlcity.gov.cn/wsbb/"
+        ],
+        "verificationStatus": "usual-timing-verified",
+        "imageAlt": "Rime coating evergreen trees in Jilin",
+        "imageCredit": {
+          "origin": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E9%9B%BE%E5%87%87_Frosty_Pines_in_Jilin_-_panoramio.jpg",
+          "title": "吉林雾凇 Frosty Pines in Jilin - panoramio.jpg",
+          "artist": "Jacky Lee",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "changes": "Converted to WebP and cropped to 4:3 for display."
+        }
+      }
+    ]
+  }
+}

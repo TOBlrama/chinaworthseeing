@@ -1,0 +1,388 @@
+@media (min-width: 783px) {
+    body .main-navigation .cws-mega-menu > .sub-menu:has(> .cws-mega-group--months) {
+        grid-template-columns: minmax(0, 1fr) minmax(172px, 1.3fr) repeat(2, minmax(0, 1fr));
+        padding-inline: max(24px, calc((100vw - 1240px) / 2)) !important;
+        column-gap: clamp(16px, 2.5vw, 36px);
+    }
+
+    body .main-navigation .cws-mega-group--months > .sub-menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 782px) {
+    body .main-navigation .cws-mega-group--months.is-open > .sub-menu {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 16px;
+    }
+
+    body .main-navigation .cws-mega-group--months > .sub-menu a {
+        display: flex !important;
+        min-height: 44px;
+        align-items: center;
+    }
+}
+
+.cws-monthly-page .entry-header,
+.cws-monthly-page .post-thumbnail { display: none; }
+.cws-monthly-page .site-main { padding-bottom: 0; }
+
+.cws-monthly-page .site-main article.page,
+.cws-monthly-page .entry-content,
+.cws-monthly-page .entry-content > .cws-monthly-guide {
+    width: 100%;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0;
+}
+
+.cws-monthly-guide {
+    --month-paper: #faf9f6;
+    --month-ink: #242321;
+    --month-rule: #d3cec4;
+    --month-blank: #eeebe3;
+    --month-accent: #c91f28;
+    --month-section-spacing: clamp(32px, 5vw, 72px);
+    --month-links-spacing: 32px;
+    background: var(--month-paper);
+    color: var(--month-ink);
+    font: 1rem/1.65 "PT Sans", Arial, sans-serif;
+}
+
+.cws-monthly-guide *,
+.cws-monthly-guide *::before { box-sizing: border-box; }
+/* The theme constrains every nested group to the prose measure by default. */
+.cws-monthly-guide .wp-block-group__inner-container { display: contents; }
+.entry-content .cws-monthly-guide .wp-block-group__inner-container > * {
+    max-width: none !important;
+}
+.cws-monthly-guide .cws-month-description {
+    width: 100%;
+    margin: 0 !important;
+}
+
+.cws-monthly-guide .cws-month-section {
+    width: min(90%, 1190px);
+    max-width: none;
+    margin: 0 auto;
+    padding-inline: 0;
+    padding-block: var(--month-section-start, var(--month-section-spacing))
+        var(--month-section-end, var(--month-section-spacing));
+    border-bottom: 1px solid var(--month-rule);
+}
+
+.cws-monthly-guide h1,
+.cws-monthly-guide h2 {
+    margin: 0 0 1.3rem;
+    color: inherit;
+    font: normal clamp(1.8rem, 3.5vw, 3.15rem)/1.08 Georgia, serif;
+    letter-spacing: -.035em;
+}
+
+.cws-monthly-guide h1 {
+    font-size: clamp(2.75rem, 6vw, 6.25rem);
+    margin-top: .75rem;
+    margin-bottom: clamp(24px, 3.5vw, 46px);
+}
+
+.cws-monthly-guide .cws-month-label {
+    margin: 0;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.cws-monthly-guide .cws-month-media {
+    width: 100%;
+    max-width: none;
+    min-height: 128px;
+    margin: 0;
+    background: var(--month-blank);
+    border: 1px dashed var(--month-rule);
+    aspect-ratio: 16 / 10;
+}
+
+.cws-monthly-guide .cws-month-media--hero {
+    aspect-ratio: 2.75;
+}
+
+.cws-month-media .wp-block-image { margin: 0; }
+.cws-monthly-guide .cws-month-media:has(img) {
+    min-height: 0;
+    aspect-ratio: auto;
+    background: transparent;
+    border: 0;
+}
+
+.cws-monthly-guide .cws-month-destination {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: clamp(24px, 5vw, 72px);
+}
+
+/* Match the home page's centered brand statement. */
+.cws-monthly-guide .cws-month-overview {
+    width: 100%;
+    margin: 0 !important;
+    padding: clamp(40px, 4vw, 56px) max(24px, (100% - 900px) / 2);
+    background: #fff;
+    text-align: center;
+    text-wrap: balance;
+}
+.cws-month-overview h2.wp-block-heading {
+    margin: 0 0 30px;
+    color: var(--cws-ink, #1e211e);
+    font: 700 clamp(16px, 1.4vw, 18px)/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+.cws-monthly-guide .cws-month-overview p {
+    margin: 0;
+    color: #49514d;
+    font-size: clamp(16px, 1.25vw, 18px);
+    letter-spacing: .01em;
+    line-height: 1.62;
+}
+.cws-month-overview p + p { padding-top: 18px; }
+@media (max-width: 782px) {
+    .cws-monthly-guide .cws-month-overview { padding: 32px 20px; }
+    .cws-month-overview h2.wp-block-heading {
+        margin-bottom: 26px;
+        font-size: 15px;
+        letter-spacing: .1em;
+    }
+}
+
+.cws-monthly-guide .cws-month-destination {
+    align-items: center;
+    margin: 0;
+    padding: clamp(22px, 3vw, 40px) 0;
+    border-top: 1px solid var(--month-rule);
+}
+.cws-monthly-guide .cws-month-destination:last-child { padding-bottom: 0; }
+
+.cws-monthly-guide .cws-month-destination--filled {
+    display: block;
+    padding: clamp(24px, 4vw, 56px) 0;
+    border: 0;
+}
+.cws-monthly-guide .cws-month-destination-title {
+    scroll-margin-top: calc(var(--cws-fixed-header-height, 55px) + 24px + var(--wp-admin--admin-bar--height, 0px));
+    margin: 0 0 clamp(16px, 2.5vw, 30px);
+    color: var(--month-ink);
+    font: italic 400 clamp(1.65rem, 3vw, 2.65rem)/1.15 Georgia, serif;
+    letter-spacing: -.02em;
+}
+.cws-monthly-guide .cws-month-destination-body {
+    display: grid;
+    grid-template-columns: minmax(0, 45fr) minmax(0, 55fr);
+    align-items: start;
+    gap: clamp(24px, 4vw, 58px);
+}
+.cws-month-destination-figure { margin: 0; }
+.cws-monthly-guide .cws-month-destination-photo {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+.cws-month-destination-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cws-monthly-guide .cws-month-destination-figure figcaption {
+    display: grid;
+    place-items: center;
+    min-height: 48px;
+    margin: 0;
+    padding: 8px 16px;
+    background: #ebf0f0;
+    color: #404644;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+}
+.cws-monthly-guide .cws-month-photo-credit {
+    margin-top: .65rem;
+    color: #5e5951;
+    font-size: .875rem;
+}
+.cws-month-photo-credit summary { cursor: pointer; }
+.cws-month-photo-credit p { margin: .4rem 0 0; }
+.cws-month-photo-credit a { color: inherit; text-decoration: underline; }
+.cws-month-photo-credit summary:focus-visible,
+.cws-month-photo-credit a:focus-visible {
+    outline: 2px solid var(--month-ink);
+    outline-offset: 3px;
+}
+.cws-monthly-guide .cws-month-destination--filled .cws-month-description {
+    color: #444744;
+    font-size: 17px;
+    line-height: 1.7;
+}
+.cws-monthly-guide .cws-month-travel-copy { margin: 0 0 1em; }
+.cws-monthly-guide :is(.cws-month-climate, .cws-month-festival-details) {
+    display: grid;
+    gap: .3rem;
+    margin: 1.3rem 0 0;
+    padding: .9rem 0;
+    border-block: 1px solid #ccc;
+}
+:is(.cws-month-climate, .cws-month-festival-details) dt { display: inline; font-weight: 700; }
+:is(.cws-month-climate, .cws-month-festival-details) dd { display: inline; margin: 0; padding: 0; font-weight: 400; }
+
+.cws-monthly-guide .cws-month-copy { margin: 0; }
+.cws-monthly-guide .cws-month-copy:empty {
+    width: min(100%, 600px);
+    min-height: 88px;
+    border-bottom: 1px solid var(--month-rule);
+}
+.cws-monthly-guide .cws-month-section:has(+ .cws-month-links) {
+    --month-section-end: var(--month-links-spacing);
+    margin-block-end: 0;
+}
+
+.cws-monthly-guide .cws-month-section:has(+ .cws-month-links) > .cws-month-festival:last-child {
+    padding-block-end: 0;
+}
+
+.cws-monthly-guide .cws-month-section:has(+ .cws-month-links) > .wp-block-group__inner-container > :last-child {
+    margin-block-end: 0;
+}
+
+.cws-monthly-guide .cws-month-section.cws-month-links {
+    --month-section-start: var(--month-links-spacing);
+    --month-section-end: var(--month-links-spacing);
+    margin-block-start: 0;
+}
+
+.cws-monthly-guide .cws-month-links > .wp-block-group__inner-container {
+    display: grid;
+    gap: var(--month-links-spacing);
+}
+
+.cws-monthly-guide .cws-month-links > .wp-block-group__inner-container > * {
+    margin: 0;
+}
+
+.cws-monthly-guide .cws-month-links h2 {
+    font-size: clamp(1.44rem, 2.8vw, 2.52rem);
+    text-align: center;
+}
+
+.cws-month-links .cws-month-source-link {
+    justify-self: end;
+    color: var(--cws-green, #244761);
+    font-size: .8rem;
+    text-underline-offset: .2em;
+}
+
+.cws-month-switcher {
+    --month-card-ink: var(--cws-green, #244761);
+}
+
+.cws-month-switcher ul {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: clamp(10px, 1.3vw, 18px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.cws-month-switcher a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--month-rule);
+    border-radius: 5px;
+    background: #fff;
+    color: var(--month-card-ink);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.cws-month-switcher__media {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 7 / 5;
+    background: var(--month-card-ink);
+}
+
+.cws-month-switcher__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: var(--month-card-focus, 50% 50%);
+    transition: transform 300ms ease;
+}
+
+.cws-month-switcher__cue {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 8px;
+    background: rgb(15 30 25 / .48);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 700;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 300ms ease;
+    pointer-events: none;
+}
+
+.cws-month-switcher__label {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-height: 44px;
+    padding: 8px 12px;
+    color: var(--month-card-ink);
+    font-size: .9rem;
+}
+
+.cws-month-switcher a:focus-visible {
+    outline: 2px solid var(--month-card-ink);
+    outline-offset: 3px;
+}
+
+.cws-month-switcher a:focus-visible .cws-month-switcher__cue { opacity: 1; }
+
+.cws-month-switcher a[aria-current="page"] {
+    border-color: var(--month-card-ink);
+    font-weight: 700;
+}
+
+@media (hover: hover) {
+    .cws-month-switcher a:hover .cws-month-switcher__cue { opacity: 1; }
+    .cws-month-switcher a:hover img { transform: scale(1.03); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cws-month-switcher__media img,
+    .cws-month-switcher__cue { transition: none; }
+    .cws-month-switcher a:hover img { transform: none; }
+}
+
+@media (max-width: 1023px) {
+    .cws-month-switcher ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+    .cws-monthly-guide .cws-month-destination,
+    .cws-monthly-guide .cws-month-destination-body { grid-template-columns: 1fr; }
+    .cws-monthly-guide .cws-month-media--hero { aspect-ratio: 1.55; }
+    .cws-monthly-guide .cws-month-copy:empty { min-height: 54px; }
+    .cws-month-switcher ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 559.98px) {
+    .cws-monthly-guide { --month-links-spacing: 21.312px; }
+}

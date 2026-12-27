@@ -1,0 +1,123 @@
+/* Keep the theme navigation and footer. The lead contains the guide's own heading and photo. */
+.cws-first-time .site-main .entry-header,
+.cws-first-time .site-main .post-thumbnail,
+.cws-first-time .site-main .entry-footer { display:none; }
+.cws-first-time .site-main { padding-block:0; }
+.cws-first-time .site-main article.page { max-width:none; padding:0; margin:0; }
+.cws-first-time .site-main article.page .entry-content {
+    -webkit-font-smoothing:antialiased;
+    --ink:#161c20;
+    --blue:#15496a;
+    --quiet:#586269;
+    width:min(91%,1190px);
+    max-width:none;
+    margin:0 auto;
+    padding:0;
+    color:var(--ink);
+    font:16px/1.48 "Helvetica Neue",Arial,sans-serif;
+    text-align:left;
+}
+.cws-first-time #main .entry-content > :is(section,details) { width:100%; max-width:none; margin:0; }
+.cws-first-time .entry-content * { box-sizing:border-box; }
+.cws-first-time .entry-content :where(h1,h2,h3,p,li,article,figure,figcaption,details,section) {
+    font:inherit; color:inherit; margin:0; padding:0; letter-spacing:normal; text-align:left;
+}
+.cws-first-time .entry-content :is(h1,h2,h3)::before,
+.cws-first-time .entry-content :is(h1,h2,h3)::after { display:none; }
+.cws-first-time .entry-content img { display:block; width:100%; height:auto; object-fit:cover; margin:0; }
+.cws-first-time .entry-content a { color:var(--blue); text-decoration:underline; text-underline-offset:.19em; text-decoration-thickness:1px; }
+.cws-first-time .entry-content :focus-visible { outline:3px solid #b25224; outline-offset:4px; }
+.cws-first-time .entry-content summary { cursor:pointer; list-style:none; }
+.cws-first-time .entry-content summary::-webkit-details-marker { display:none; }
+.cws-first-time .entry-content :is(summary,figcaption a):hover { text-decoration:underline; text-underline-offset:4px; }
+.cws-first-time .entry-content figcaption,
+.cws-first-time .entry-content .sectionhead { display:flex; align-items:center; justify-content:space-between; }
+.cws-first-time .entry-content .lead { display:grid; grid-template-columns:53% 1fr; gap:5%; align-items:center; padding:13px 0 29px; }
+.cws-first-time .entry-content .lead img { aspect-ratio:1.64; object-position:center 97%; }
+.cws-first-time .entry-content figcaption { margin-top:8px; font-size:13px; color:var(--quiet); gap:10px; flex-wrap:wrap; }
+.cws-first-time .entry-content figcaption a { text-decoration:none; color:inherit; }
+.cws-first-time .entry-content h1 { font-size:clamp(40px,4.3vw,58px); font-weight:650; line-height:1.01; letter-spacing:-.038em; color:#11161a; }
+.cws-first-time .entry-content .intro { padding-bottom:22px; }
+.cws-first-time .entry-content h2, .cws-first-time .entry-content h3 { font-weight:650; letter-spacing:-.024em; line-height:1.22; }
+.cws-first-time .entry-content h2 { font-size:clamp(24px,2.05vw,29px); }
+.cws-first-time .entry-content h3 { font-size:19px; }
+.cws-first-time .entry-content .intro h2 { margin:clamp(20px,2.5vw,36px) 0 10px; font-size:21px; }
+.cws-first-time .entry-content .intro p { font-size:clamp(16px,1.43vw,19px); line-height:1.48; max-width:43ch; text-wrap:pretty; }
+.cws-first-time .entry-content .intro p+p { margin-top:12px; }
+.cws-first-time .entry-content .sectionhead { border-top:1.5px solid var(--ink); padding:22px 0; gap:14px; flex-wrap:wrap; }
+.cws-first-time .entry-content .sectionhead a { font-size:15px; }
+.cws-first-time .entry-content .apps { font:inherit; list-style:none; padding:0; margin:0 0 34px; display:grid; grid-template-columns:repeat(5,1fr); gap:3%; }
+.cws-first-time .entry-content .app { font-family:inherit; display:flex; align-items:center; gap:12px; color:inherit; text-decoration:none; line-height:1.2; }
+.cws-first-time .entry-content .app img { width:clamp(44px,4.4vw,54px); height:auto; border-radius:23%; outline:1px solid #15354b13; outline-offset:-1px; flex:none; }
+.cws-first-time .entry-content .app strong { display:block; font-size:18px; letter-spacing:-.02em; }
+.cws-first-time .entry-content .app small { display:block; color:var(--quiet); font-size:14px; margin-top:4px; }
+.cws-first-time .entry-content .apps p, .cws-first-time .entry-content .daily p { color:#343c40; line-height:1.5; text-wrap:pretty; }
+.cws-first-time .entry-content .apps p { margin-top:12px; }
+.cws-first-time .entry-content .daily { display:grid; grid-template-columns:1fr 1fr; column-gap:6%; margin-bottom:4px; }
+.cws-first-time .entry-content .daily article { border-top:1px solid #d8dddf; padding:18px 0 21px; }
+.cws-first-time .entry-content .daily p { margin-top:5px; }
+.cws-first-time .entry-content .daily b { white-space:nowrap; font-weight:550; }
+.cws-first-time .entry-content .sources { color:var(--quiet); font-size:14px; padding:0 0 20px; }
+.cws-first-time .entry-content .sources summary { display:inline-block; padding:8px 0; }
+.cws-first-time .entry-content .sources summary:after { content:' +'; }
+.cws-first-time .entry-content .sources[open] summary:after { content:' −'; }
+.cws-first-time .entry-content .sources p { margin:5px 0; }
+
+@media(max-width:1050px){
+    .cws-first-time .entry-content .lead { grid-template-columns:49% 1fr; gap:4%; }
+    .cws-first-time .entry-content .lead img { aspect-ratio:1.36; }
+    .cws-first-time .entry-content .apps { gap:2%; }
+    .cws-first-time .entry-content .app { gap:8px; }
+    .cws-first-time .entry-content .app strong { font-size:16px; }
+    .cws-first-time .entry-content .app small { font-size:13px; }
+    .cws-first-time .entry-content .apps p { font-size:15px; }
+}
+
+@media(max-width:890px){
+    .cws-first-time .entry-content .apps { display:block; margin:0 0 18px; }
+    .cws-first-time .entry-content .apps li { display:grid; grid-template-columns:35% 1fr; gap:14px; align-items:center; border-top:1px solid #dce1e3; padding:13px 0; }
+    .cws-first-time .entry-content .apps p { margin:0; }
+    .cws-first-time .entry-content .app { gap:12px; }
+    .cws-first-time .entry-content .app strong { font-size:17px; }
+    .cws-first-time .entry-content .lead img { aspect-ratio:1.15; }
+}
+
+@media(max-width:770px){
+    .cws-first-time .site-main article.page .entry-content { width:min(90vw,100%); }
+    .cws-first-time .entry-content .lead { grid-template-columns:1fr; padding:8px 0 29px; gap:23px; }
+    .cws-first-time .entry-content .lead img { aspect-ratio:1.55; }
+    .cws-first-time .entry-content .intro { padding:0; }
+    .cws-first-time .entry-content .intro h2 { margin-top:19px; margin-bottom:6px; font-size:19px; }
+    .cws-first-time .entry-content h1 { font-size:clamp(33px,7.6vw,44px); }
+    .cws-first-time .entry-content figcaption { font-size:12px; margin-top:6px; gap:4px; }
+    .cws-first-time .entry-content .sectionhead { padding:19px 0 16px; gap:8px; }
+    .cws-first-time .entry-content .sectionhead h2 { font-size:22px; }
+    .cws-first-time .entry-content .sectionhead a { font-size:14px; }
+    .cws-first-time .entry-content .daily { grid-template-columns:1fr; }
+    .cws-first-time .entry-content .daily article { padding:15px 0; }
+    .cws-first-time .entry-content .daily h3 { font-size:18px; }
+}
+
+@media(max-width:560px){
+    .cws-first-time .entry-content .apps li { grid-template-columns:minmax(0,43%) 1fr; gap:10px; }
+    .cws-first-time .entry-content .app img { width:39px; }
+    .cws-first-time .entry-content .app { gap:9px; }
+    .cws-first-time .entry-content .app strong { font-size:16px; }
+    .cws-first-time .entry-content .app small { font-size:12px; }
+    .cws-first-time .entry-content .apps p { line-height:1.38; }
+}
+
+@media(max-width:380px){
+    .cws-first-time .entry-content .apps li { display:block; padding:14px 0; }
+    .cws-first-time .entry-content .app img { width:38px; }
+    .cws-first-time .entry-content .apps p { margin:6px 0 0 47px; }
+}
+
+@media print{
+    .cws-first-time .site-main article.page .entry-content { width:100%; }
+    .cws-first-time .entry-content .lead img { aspect-ratio:1.3; }
+    .cws-first-time .entry-content .lead { padding-bottom:14px; }
+    .cws-first-time .entry-content h1 { font-size:31px; }
+    .cws-first-time .entry-content .intro p, .cws-first-time .entry-content .daily p, .cws-first-time .entry-content .apps p { font-size:13px; }
+    .cws-first-time .entry-content .apps li, .cws-first-time .entry-content .daily article { break-inside:avoid; padding:8px 0; }
+}

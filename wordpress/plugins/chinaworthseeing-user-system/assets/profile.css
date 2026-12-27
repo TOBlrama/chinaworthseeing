@@ -1,0 +1,150 @@
+
+#primary.cwsu-profile {
+  --ink:#0b1933; --navy:#092654; --muted:#4b6078; --line:#d6e0e9;
+  --border:#afbecf; --paper:#f5f9fd; --accent:#154672; --selected:#e1f2ff;
+  --serif:Georgia,"Times New Roman",serif; --wrap:min(87%,1260px);
+}
+#primary.cwsu-profile * {box-sizing:border-box}
+#primary.cwsu-profile {margin:0; padding:var(--cws-fixed-header-height,55px) 0 1px; color:var(--ink); background:var(--paper); --blue:#244761; font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+#primary.cwsu-profile h1, #primary.cwsu-profile h2, #primary.cwsu-profile p, #primary.cwsu-profile form, #primary.cwsu-profile label, #primary.cwsu-profile input, #primary.cwsu-profile select, #primary.cwsu-profile button, #primary.cwsu-profile textarea {margin:0; text-transform:none; letter-spacing:normal; box-shadow:none}
+#primary.cwsu-profile h1, #primary.cwsu-profile h2 {font:700 29px/1.2 var(--serif); letter-spacing:-.025em}
+#primary.cwsu-profile a, #primary.cwsu-profile button {color:inherit; cursor:pointer; text-decoration:none}
+#primary.cwsu-profile button, #primary.cwsu-profile input, #primary.cwsu-profile select, #primary.cwsu-profile textarea {font:inherit; color:inherit}
+#primary.cwsu-profile button {padding:0; background:none; border:0; box-shadow:none; text-transform:none; letter-spacing:0; min-height:0; border-radius:0}
+#primary.cwsu-profile [hidden] {display:none!important}
+#primary.cwsu-profile svg {display:block; flex:none; width:22px; height:22px; stroke:currentColor; fill:none; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round}
+#primary.cwsu-profile :focus-visible {outline:3px solid #2078b6; outline-offset:3px}
+#primary.cwsu-profile .identity, #primary.cwsu-profile .date, #primary.cwsu-profile .actions, #primary.cwsu-profile .tag span, #primary.cwsu-profile .account-actions button, #primary.cwsu-profile .primary {display:flex; align-items:center}
+#primary.cwsu-profile .account-actions button:hover, #primary.cwsu-profile .quiet:hover {background:#eff6fb}
+#primary.cwsu-profile .portrait .cwsu-avatar {background:var(--navy); color:white; border-radius:50%; justify-content:center; overflow:hidden; width:100%; height:100%; font:700 3.5rem var(--serif)}
+#primary.cwsu-profile .portrait .cwsu-avatar img {display:block; width:100%; height:100%; object-fit:cover}
+#primary.cwsu-profile .primary {background:var(--navy); color:#fff; border-radius:10px; min-height:46px; padding:10px 26px; font-weight:650; justify-content:center}
+#primary.cwsu-profile .primary:hover {background:var(--accent)}
+#primary.cwsu-profile .banner {height:clamp(156px,14vw,238px); display:grid; align-items:center; background:linear-gradient(90deg,#f8fbfe 1%,#f8fbfece 24%,transparent 45%) center / 100% 100% no-repeat,url("tiananmen.webp") right 53% / auto 177% no-repeat #fbfcfe}
+#primary.cwsu-profile h1 {width:var(--wrap); margin:auto; font-size:clamp(42px,3.7vw,56px); color:#071938}
+#primary.cwsu-profile .layout {width:var(--wrap); margin:-18px auto 44px; display:grid; grid-template-columns:26% minmax(0,1fr); gap:clamp(18px,1.6vw,26px); align-items:start}
+#primary.cwsu-profile .panel, #primary.cwsu-profile dialog {background:white; border:1px solid #e0e9f1; box-shadow:0 3px 7px #152d4910,0 10px 25px #20436106; border-radius:16px}
+#primary.cwsu-profile aside {min-width:0; padding:32px clamp(16px,1.55vw,24px) 20px}
+#primary.cwsu-profile .identity {flex-direction:column; text-align:center; gap:18px; padding-bottom:28px}
+#primary.cwsu-profile .portrait {position:relative; width:min(78%,204px); aspect-ratio:1; flex:none}
+#primary.cwsu-profile #cws-camera {display:grid; place-items:center; position:absolute; right:5%; bottom:4%; background:white; color:var(--navy); width:46px; height:46px; border-radius:50%; border:1px solid var(--line); box-shadow:0 2px 8px #09244735}
+#primary.cwsu-profile #cws-camera:hover {background:var(--selected)}
+#primary.cwsu-profile #cws-camera svg {width:24px; height:24px}
+#primary.cwsu-profile .details {min-width:0; max-width:100%; overflow-wrap:anywhere}
+#primary.cwsu-profile #cws-full {font-size:clamp(24px,2.17vw,33px)}
+#primary.cwsu-profile .email {margin:7px 0 9px; font-size:17px}
+#primary.cwsu-profile .date {justify-content:center; gap:9px; color:var(--muted)}
+#primary.cwsu-profile .date svg {width:20px}
+#primary.cwsu-profile .account-actions button {width:100%; gap:16px; padding:18px 6px; border-top:1px solid var(--line); text-align:left; font-weight:500}
+#primary.cwsu-profile .account-actions button svg:nth-child(2) {margin-left:auto; width:18px}
+#primary.cwsu-profile form.panel {min-width:0; padding:22px clamp(22px,2.25vw,34px)}
+#primary.cwsu-profile .fields {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px 26px; margin-top:11px}
+#primary.cwsu-profile .field {display:grid; gap:4px; font-weight:620; font-size:15px; min-width:0}
+#primary.cwsu-profile .wide {grid-column:1/-1}
+#primary.cwsu-profile .field small, #primary.cwsu-profile #cws-count {font-size:14px; color:var(--muted); font-weight:400}
+#primary.cwsu-profile input[type=text], #primary.cwsu-profile select, #primary.cwsu-profile textarea {display:block; width:100%; min-width:0; border-radius:8px; border:1px solid var(--border); padding:8px 14px; font-size:16px; font-weight:400; background:white; min-height:40px; line-height:1.35}
+#primary.cwsu-profile textarea {resize:vertical; min-height:72px}
+#primary.cwsu-profile :is(input,select,textarea):focus {border-color:var(--accent); outline:2px solid #5092c54a; outline-offset:0}
+#primary.cwsu-profile .choice {position:relative; min-width:0}
+#primary.cwsu-profile select {appearance:none; cursor:pointer; padding-right:37px}
+#primary.cwsu-profile .choice svg {position:absolute; width:18px; top:50%; right:13px; transform:translateY(-50%); pointer-events:none}
+#primary.cwsu-profile #cws-count {text-align:right; font-variant-numeric:tabular-nums}
+#primary.cwsu-profile .interests, #primary.cwsu-profile .actions {border-top:1px solid var(--line); margin-top:15px; padding-top:16px}
+#primary.cwsu-profile .interests p {color:var(--muted); margin-top:3px}
+#primary.cwsu-profile .tags {display:flex; flex-wrap:wrap; gap:11px; margin-top:14px}
+#primary.cwsu-profile .tag {position:relative; cursor:pointer; flex-grow:1; max-width:calc(100% - 1px)}
+#primary.cwsu-profile .tag:nth-last-child(-n+2) {flex-grow:0}
+#primary.cwsu-profile .tag span svg:last-child {margin-left:auto}
+#primary.cwsu-profile .tag input {position:absolute; opacity:0; width:1px; height:1px}
+#primary.cwsu-profile .tag span {gap:11px; min-height:43px; border-radius:18px; border:1px solid var(--border); padding:7px 15px 7px 18px; font-size:15px; font-weight:500; white-space:nowrap}
+#primary.cwsu-profile .tag span svg:last-child {visibility:hidden; width:18px; stroke-width:2.5}
+#primary.cwsu-profile .tag :checked+span {background:var(--selected); border-color:var(--accent); color:#08264a; box-shadow:inset 0 0 0 .25px var(--accent)}
+#primary.cwsu-profile .tag :checked+span svg:last-child {visibility:visible}
+#primary.cwsu-profile .tag :focus-visible+span {outline:3px solid #2078b6; outline-offset:2px}
+#primary.cwsu-profile .tag:hover span {border-color:var(--accent)}
+@media(min-width:1400px) {
+  #primary.cwsu-profile .tag span {font-size:16px; gap:12px; padding-inline:18px}
+}
+#primary.cwsu-profile .actions {justify-content:flex-end; gap:20px; margin-top:26px}
+#primary.cwsu-profile .quiet {min-height:44px; padding:10px 16px; border-radius:8px; font-weight:500}
+#primary.cwsu-profile dialog {color:var(--ink); width:min(420px,92vw); padding:28px}
+#primary.cwsu-profile dialog::backdrop {background:#061b33a1}
+#primary.cwsu-profile dialog h2 {font-size:25px; padding-right:30px}
+#primary.cwsu-profile dialog p {margin:16px 0; color:var(--muted)}
+#primary.cwsu-profile #cws-photo .close, #primary.cwsu-profile #cws-pass-dialog .close {width:auto; min-height:0; margin:0; border:0; background:white; color:var(--ink);position:absolute; top:16px; right:16px; padding:10px}
+#primary.cwsu-profile dialog .primary, #primary.cwsu-profile dialog .quiet {display:block; width:100%; margin-top:10px}
+@media(max-width:1200px) {
+  #primary.cwsu-profile {--wrap:93%}
+  #primary.cwsu-profile .account-actions button {gap:10px; font-size:15px}
+  #primary.cwsu-profile .tag span {gap:8px; padding-inline:12px}
+  #primary.cwsu-profile .date {font-size:14px}
+}
+@media(max-width:1020px) {
+  #primary.cwsu-profile .layout {grid-template-columns:248px minmax(0,1fr)}
+  #primary.cwsu-profile .fields {column-gap:14px}
+  #primary.cwsu-profile .banner {background-size:100% 100%,auto 177%}
+}
+@media(max-width:830px) {
+  #primary.cwsu-profile .layout {grid-template-columns:minmax(0,1fr); gap:16px}
+  #primary.cwsu-profile aside {padding:20px 22px 6px}
+  #primary.cwsu-profile .identity {flex-direction:row; text-align:left; padding-bottom:18px; gap:22px}
+  #primary.cwsu-profile .portrait {width:112px}
+  #primary.cwsu-profile #cws-camera {width:38px; height:38px; right:0; bottom:0}
+  #primary.cwsu-profile #cws-camera svg {width:20px}
+  #primary.cwsu-profile .email {margin:4px 0; font-size:15px}
+  #primary.cwsu-profile .date {justify-content:flex-start}
+  #primary.cwsu-profile .account-actions {display:flex; justify-content:space-between; border-top:1px solid var(--line)}
+  #primary.cwsu-profile .account-actions button {width:auto; border:none; padding:13px 0}
+  #primary.cwsu-profile .account-actions button svg {width:18px}
+  #primary.cwsu-profile .account-actions button svg:nth-child(2) {display:none}
+  #primary.cwsu-profile .banner {height:142px; background-size:100% 100%,auto 177%}
+  #primary.cwsu-profile h1 {font-size:38px}
+}
+@media(max-width:670px) {
+  #primary.cwsu-profile .banner {height:130px; background-size:100% 100%,115% auto; background-position:center,22% 50%; position:relative; isolation:isolate}
+  #primary.cwsu-profile .banner:before {content:""; position:absolute; inset:0; background:linear-gradient(90deg,#f7fbff 0%,#f7fbffe6 39%,transparent 57%); z-index:-1}
+  #primary.cwsu-profile h1 {font-size:clamp(26px,7.5vw,38px); padding-bottom:12px}
+  #primary.cwsu-profile .layout {margin-top:-16px; position:relative}
+  #primary.cwsu-profile .fields {grid-template-columns:minmax(0,1fr); row-gap:14px}
+  #primary.cwsu-profile .panel {border-radius:13px}
+  #primary.cwsu-profile form.panel {padding:20px 17px}
+  #primary.cwsu-profile h2 {font-size:24px}
+  #primary.cwsu-profile aside {padding:16px 16px 3px}
+  #primary.cwsu-profile .identity {gap:14px; padding-bottom:14px}
+  #primary.cwsu-profile .portrait {width:clamp(76px,22vw,104px)}
+  #primary.cwsu-profile #cws-full {font-size:22px}
+  #primary.cwsu-profile #cws-camera {width:34px; height:34px; right:-4px; bottom:-3px}
+  #primary.cwsu-profile .date, #primary.cwsu-profile .email, #primary.cwsu-profile .account-actions button {font-size:14px}
+  #primary.cwsu-profile .date, #primary.cwsu-profile .account-actions button {gap:6px}
+  #primary.cwsu-profile .date svg {width:16px}
+  #primary.cwsu-profile .tags {gap:9px 7px}
+  #primary.cwsu-profile .tag span {font-size:14px; padding:7px 10px; gap:7px; min-height:44px}
+  #primary.cwsu-profile .tag svg {width:19px}
+  #primary.cwsu-profile .tag span svg:last-child {width:14px}
+  #primary.cwsu-profile .actions {flex-wrap:wrap; gap:8px}
+  #primary.cwsu-profile .primary {padding-inline:19px}
+  #primary.cwsu-profile textarea {min-height:110px}
+}
+@media(max-width:520px) {
+  #primary.cwsu-profile .tags {display:grid; grid-template-columns:minmax(0,1.13fr) minmax(0,1fr)}
+  #primary.cwsu-profile .tag span {height:100%; white-space:normal; line-height:1.2; padding-inline:12px; font-size:14px; gap:8px}
+  #primary.cwsu-profile .tag span svg:last-child, #primary.cwsu-profile .tag :checked+span svg:first-child {display:none}
+  #primary.cwsu-profile .tag :checked+span svg:last-child {display:block; order:-1; width:19px; margin:0}
+}
+@media(max-width:380px) {
+  #primary.cwsu-profile .date {font-size:12px}
+  #primary.cwsu-profile .tag span {padding-inline:8px; gap:5px; font-size:13px}
+  #primary.cwsu-profile .account-actions button {font-size:13px}
+}
+@media(forced-colors:active) {
+  #primary.cwsu-profile .tag :checked+span {outline:2px solid SelectedItem}
+}
+
+#primary.cwsu-profile .panel p[role], #primary.cwsu-profile dialog p[role] {padding:12px 16px; margin:0 0 16px; border-radius:8px; background:#edf7f1; color:#17583f}
+#primary.cwsu-profile :is(.panel,dialog) p[role=alert] {color:#8c2420; background:#fff0ef}
+#primary.cwsu-profile dialog {margin:auto; max-height:90dvh; overflow:auto}
+#primary.cwsu-profile .cwsu-card label {margin:18px 0 6px}
+#primary.cwsu-profile .cwsu-secret button {width:64px; min-height:44px; color:var(--blue); border-radius:6px}
+#primary.cwsu-profile .cwsu-secret input {padding-right:70px; height:48px}
+#primary.cwsu-profile button.cwsu-primary {margin-top:22px; border-radius:8px; min-height:46px; color:white; background:var(--navy)}
+#primary.cwsu-profile .primary:disabled {opacity:.65; cursor:wait}

@@ -1,0 +1,226 @@
+{
+  "january": {
+    "city": "Harbin",
+    "heroImage": {
+      "768": "january-768.webp",
+      "1280": "january-1280.webp",
+      "1920": "january-1920.webp"
+    },
+    "heroImageAlt": "Coloured ice sculptures and a locomotive carved from ice at Harbin Ice and Snow World",
+    "imagePosition": "50% 48%",
+    "mobileImagePosition": "64% 50%",
+    "overlayOpacity": 0.18,
+    "credit": {
+      "origin": "https://commons.wikimedia.org/wiki/File:Harbin_Ice_%26_Snow_Festival_2026.jpg",
+      "title": "Harbin Ice & Snow Festival 2026.jpg",
+      "artist": "Garosio33",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "february": {
+    "city": "Qujing",
+    "heroImage": {
+      "768": "february-768.webp",
+      "1280": "february-1280.webp",
+      "1920": "february-1920.webp"
+    },
+    "heroImageAlt": "Yellow rapeseed fields and karst hills in Luoping, Qujing",
+    "imagePosition": "50% 52%",
+    "mobileImagePosition": "51% 50%",
+    "overlayOpacity": 0.26,
+    "credit": {
+      "title": "Canola field in Luoping.JPG",
+      "artist": "Fanghong",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "origin": "https://commons.wikimedia.org/wiki/File:Canola_field_in_Luoping.JPG"
+    }
+  },
+  "march": {
+    "city": "Wuxi",
+    "heroImage": {
+      "768": "march-768.webp",
+      "1280": "march-1280.webp",
+      "1920": "march-1920.webp"
+    },
+    "heroImageAlt": "Visitors among cherry trees in bloom at Yuantouzhu’s Cherry Blossom Valley in Wuxi",
+    "imagePosition": "50% 38%",
+    "mobileImagePosition": "48% 48%",
+    "overlayOpacity": 0.3,
+    "credit": {
+      "origin": "https://commons.wikimedia.org/wiki/File:Cherry_Blossom_Valley,_Yuantouzhu.jpg",
+      "title": "Cherry Blossom Valley, Yuantouzhu.jpg",
+      "artist": "Huanokinhejo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "april": {
+    "city": "Luoyang",
+    "heroImage": {
+      "768": "april-768.webp",
+      "1280": "april-1280.webp",
+      "1664": "april-1664.webp"
+    },
+    "heroImageAlt": "Pink peonies in flower at Wangcheng Park in Luoyang",
+    "imagePosition": "50% 47%",
+    "mobileImagePosition": "47% 50%",
+    "overlayOpacity": 0.22,
+    "credit": {
+      "origin": "https://commons.wikimedia.org/wiki/File:%E7%89%A1%E4%B8%B9-%E6%A1%83%E8%8A%B1%E6%BB%BF%E5%9C%92_Paeonia_suffruticosa_%27Peach-Flower-filled_Garden%27_-%E6%B4%9B%E9%99%BD%E7%8E%8B%E5%9F%8E%E5%85%AC%E5%9C%92_Luoyang,_China-_(12452316823).jpg",
+      "title": "牡丹-桃花滿園 Paeonia suffruticosa 'Peach-Flower-filled Garden' -洛陽王城公園 Luoyang, China- (12452316823).jpg",
+      "artist": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "may": {
+    "city": "Kunming",
+    "heroImage": {
+      "768": "may-768.webp",
+      "1280": "may-1280.webp"
+    },
+    "heroImageAlt": "Jacaranda canopies in bloom along Jiaochang Middle Road in Kunming",
+    "imagePosition": "50% 54%",
+    "mobileImagePosition": "52% 50%",
+    "overlayOpacity": 0.24,
+    "credit": {
+      "origin": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E5%B8%82%E6%95%99%E5%9C%BA%E4%B8%AD%E8%B7%AF%E8%93%9D%E8%8A%B1%E6%A5%B9_-_%E8%88%AA%E6%8B%8D_-_2025-05-17_17.jpg",
+      "title": "昆明市教场中路蓝花楹 - 航拍 - 2025-05-17 17.jpg",
+      "artist": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "june": {
+    "city": "Yining",
+    "heroImage": {
+      "768": "june-768.webp",
+      "1280": "june-1280.webp"
+    },
+    "heroImageAlt": "Rows of flowering lavender beneath a blue sky in the Ili Valley",
+    "imagePosition": "50% 60%",
+    "mobileImagePosition": "47% 52%",
+    "overlayOpacity": 0.24,
+    "credit": {
+      "origin": "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E7%8A%81%E8%96%B0%E8%A1%A3%E8%8D%89%E5%9B%AD_-_panoramio.jpg",
+      "title": "伊犁薰衣草园 - panoramio.jpg",
+      "artist": "Benjamin W.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "july": {
+    "city": "Hulunbuir",
+    "heroImage": {
+      "768": "july-768.webp",
+      "1280": "july-1280.webp",
+      "1600": "july-1600.webp"
+    },
+    "heroImageAlt": "Horses grazing on the grasslands of Hulunbuir",
+    "imagePosition": "50% 26%",
+    "mobileImagePosition": "24% 56%",
+    "overlayOpacity": 0.25,
+    "credit": {
+      "title": "Hulunbuir Grasslands, Inner Mongolia - 9758870183.jpg",
+      "artist": "Sergio Tittarini",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "origin": "https://commons.wikimedia.org/wiki/File:Hulunbuir_Grasslands,_Inner_Mongolia_-_9758870183.jpg"
+    }
+  },
+  "august": {
+    "city": "Weihai",
+    "heroImage": {
+      "768": "august-768.webp",
+      "1280": "august-1280.webp",
+      "1920": "august-1920.webp"
+    },
+    "heroImageAlt": "Summer shoreline at Naxianghai Beach in Weihai",
+    "imagePosition": "50% 60%",
+    "mobileImagePosition": "30% 55%",
+    "overlayOpacity": 0.29,
+    "credit": {
+      "title": "Naxianghai in Weihai 20180711.jpg",
+      "artist": "Sunyiming steven",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "origin": "https://commons.wikimedia.org/wiki/File:Naxianghai_in_Weihai_20180711.jpg"
+    }
+  },
+  "september": {
+    "city": "Dunhuang",
+    "heroImage": {
+      "768": "september-768.webp",
+      "1280": "september-1280.webp",
+      "1920": "september-1920.webp"
+    },
+    "heroImageAlt": "Crescent Lake surrounded by the Singing Sand Dunes in Dunhuang",
+    "imagePosition": "50% 53%",
+    "mobileImagePosition": "46% 53%",
+    "overlayOpacity": 0.28,
+    "credit": {
+      "title": "Crescent Lake from the Singing Sand Dunes (20230918101214).jpg",
+      "artist": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "origin": "https://commons.wikimedia.org/wiki/File:Crescent_Lake_from_the_Singing_Sand_Dunes_(20230918101214).jpg"
+    }
+  },
+  "october": {
+    "city": "Jiuzhaigou",
+    "heroImage": {
+      "768": "october-768.webp",
+      "1280": "october-1280.webp",
+      "1920": "october-1920.webp"
+    },
+    "heroImageAlt": "Autumn trees reflected in Five Flower Lake in Jiuzhaigou",
+    "imagePosition": "50% 57%",
+    "mobileImagePosition": "50% 54%",
+    "overlayOpacity": 0.27,
+    "credit": {
+      "title": "1 jiuzhaigou valley wu hua hai 2011b.jpg",
+      "artist": "Chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "origin": "https://commons.wikimedia.org/wiki/File:1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg"
+    }
+  },
+  "november": {
+    "city": "Nanjing",
+    "heroImage": {
+      "768": "november-768.webp",
+      "1280": "november-1280.webp"
+    },
+    "heroImageAlt": "Red maple leaves at Qixia Temple on Qixia Mountain in Nanjing",
+    "imagePosition": "50% 50%",
+    "mobileImagePosition": "55% 50%",
+    "overlayOpacity": 0.23,
+    "credit": {
+      "origin": "https://commons.wikimedia.org/wiki/File:Qixia_Mountain_Autumn.jpg",
+      "title": "Qixia Mountain Autumn.jpg",
+      "artist": "Haha169",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "december": {
+    "city": "Jilin City",
+    "heroImage": {
+      "768": "december-768.webp",
+      "1280": "december-1280.webp"
+    },
+    "heroImageAlt": "Rime coating evergreen trees in Jilin",
+    "imagePosition": "50% 46%",
+    "mobileImagePosition": "55% 50%",
+    "overlayOpacity": 0.3,
+    "credit": {
+      "origin": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E9%9B%BE%E5%87%87_Frosty_Pines_in_Jilin_-_panoramio.jpg",
+      "title": "吉林雾凇 Frosty Pines in Jilin - panoramio.jpg",
+      "artist": "Jacky Lee",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  }
+}

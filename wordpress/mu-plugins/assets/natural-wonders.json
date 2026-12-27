@@ -1,0 +1,23 @@
+{
+  "guilin/li-river": ["water", "Cruise from Guilin towards Yangshuo to see limestone peaks rise above the bends of the Li River."],
+  "may/zhangjiajie": ["mountains", "Walk beside Golden Whip Stream, then head up to Yuanjiajie when the clouds lift from the sandstone pillars.", "Zhangjiajie National Forest Park", "张家界国家森林公园", "Golden Whip Stream"],
+  "hangzhou/west-lake": ["water", "Follow the willow-lined Su Causeway for views across the water, or take a boat to Three Pools Mirroring the Moon."],
+  "guilin/longji-rice-terraces": ["fields", "Compare the paths above Ping’an and Dazhai, where the rice terraces change from silver to green to gold."],
+  "october/jiuzhaigou": ["water", "Look for reflections of red and gold leaves from the boardwalks around Five Flower Lake.", "Jiuzhaigou Valley", "九寨沟", "Five Flower Lake"],
+  "september/dunhuang": ["desert", "Visit late in the day to see the shadows lengthen across the dunes that surround Crescent Moon Spring.", "Mingsha Mountain & Crescent Moon Spring", "鸣沙山月牙泉", "Crescent Moon Spring"],
+  "november/huangshan": ["mountains", "Look for pines clinging to granite pinnacles and, on a lucky morning, clouds below the ridges.", "Mount Huangshan", "黄山", "granite peaks"],
+  "guilin/elephant-trunk-hill": ["mountains", "Start on the opposite bank to see the elephant’s profile, then walk closer to the arch at Water Moon Cave."],
+  "hangzhou/longjing-tea-village": ["fields", "Wander between rows of tea bushes on the hillside and stop in the village for a glass of Dragon Well tea."],
+  "january/sanya": ["coast", "Take a long walk along the sand, with low islands on the horizon and rainforest in the hills behind you.", "Yalong Bay", "亚龙湾", "Yalong Bay"],
+  "july/hulunbuir": ["fields", "Follow the bends of the Morigele River across open grassland, then explore the wetlands around Erguna.", "Hulunbuir Grasslands", "呼伦贝尔大草原", "grasslands of Hulunbuir"],
+  "august/enshi": ["mountains", "Look up at limestone cliffs from the shaded gorge. Check trail access after heavy summer rain.", "Enshi Grand Canyon", "恩施大峡谷", "Enshi Grand Canyon"],
+  "september/altay": ["water", "Watch the birch and larch turn gold along the water, and allow time for a side trip to Hemu village.", "Kanas", "喀纳斯", "Kanas Lake"],
+  "february/qujing": ["fields", "Head to the Jinji Peaks at dawn to see yellow rapeseed fields between the limestone hills.", "Luoping Flower Fields", "罗平油菜花田", "Jinji Peaks"],
+  "may/dali": ["water", "Cycle along the lakeshore past Bai villages with the slopes of the Cangshan Mountains in view.", "Erhai Lake", "洱海", "Erhai Lake"],
+  "september/arxan": ["forests", "Walk through the autumn woods to volcanic crater lakes and look for lava formations along the trails.", "Arxan National Forest Park", "阿尔山国家森林公园", "Arxan National Forest Park"],
+  "february/wanning": ["coast", "Watch surfers ride the winter swell or come early for a quiet morning on Hainan’s east coast.", "Riyue Bay", "日月湾", "Riyue Bay"],
+  "march/wuxi": ["water", "Follow the paths at Yuantouzhu, where cherry trees frame views of the lake and its pavilions.", "Lake Tai", "太湖", "Lake Tai"],
+  "december/jilin-city": ["water", "Visit the Songhua River early on a frosty morning for a chance to see the trees covered in rime ice.", "Wusong Island", "雾凇岛", "Wusong Island"],
+  "may/kunming": ["water", "Walk along the shore of Dianchi Lake for a broad view of the Western Hills across the water.", "Dianchi Lake", "滇池", "Dianchi Lake"],
+  "february/beihai": ["coast", "Leave the arcades of Beihai Old Street for a walk across the broad sands of Silver Beach.", "Silver Beach", "北海银滩", "Silver Beach"]
+}

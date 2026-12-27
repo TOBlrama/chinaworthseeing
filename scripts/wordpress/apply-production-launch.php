@@ -163,7 +163,8 @@ foreach ( $placeholder_pages as $placeholder_page ) {
 // WPLANG option. Saving the literal "en_US" is rejected by the settings
 // sanitizer because it is not a downloadable translation pack.
 update_option( 'WPLANG', '' );
-update_option( 'blogdescription', 'Personalised China travel planning and practical guidance for international travellers.' );
+// Keep the header's site tagline empty, as requested on 2026-10-20.
+update_option( 'blogdescription', '' );
 
 $stored_wplang    = (string) get_option( 'WPLANG' );
 $effective_locale = '' === $stored_wplang ? 'en_US' : $stored_wplang;

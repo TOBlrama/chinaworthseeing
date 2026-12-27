@@ -1,0 +1,404 @@
+.cws-city-taste-page .site-main > article.page > :is(.entry-header, .post-thumbnail) {
+    display: none;
+}
+
+.cws-city-taste-page .site-main {
+    padding-inline: 0;
+    padding-bottom: 0;
+}
+
+.cws-city-taste-page #colophon {
+    width: min(calc(100% - max(48px, 5%)), 1184px);
+    max-width: none;
+    padding: 8px 0 12px;
+}
+
+.cws-city-taste-page #colophon .site-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 0;
+    font-size: 0;
+    line-height: 0;
+}
+
+.cws-city-taste-page #colophon .site-info :is(.comma, .imprint) {
+    display: none;
+}
+
+.cws-city-taste-page #colophon .site-info :is(.site-name, .privacy-policy-link) {
+    font-size: 14px;
+    line-height: 1.5;
+    padding-block: 4px;
+}
+
+.cws-city-taste-page .site-main > article.page,
+.cws-city-taste-page .site-main > article.page > .entry-content,
+.cws-city-taste-page .entry-content > .cws-city-taste {
+    width: 100%;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0;
+}
+
+.cws-city-taste {
+    --taste-gutter: max(24px, 2.5%);
+    background: #f8fafe;
+    color: var(--cws-ink, #1e211e);
+    font: 16px/1.55 "PT Sans", Arial, sans-serif;
+}
+
+.cws-city-taste * { box-sizing: border-box; }
+
+.cws-city-taste .cws-taste-wrap {
+    width: min(calc(100% - 2 * var(--taste-gutter)), 1184px);
+    margin-inline: auto;
+}
+
+.cws-city-taste :is(h1, h2, h3) {
+    margin: 0;
+    color: inherit;
+    font-family: var(--cws-font-serif, Georgia, serif);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -.025em;
+}
+
+.cws-city-taste p { margin: 0; }
+
+.cws-taste-hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 545px;
+    background: #211713;
+    color: #fff;
+}
+
+.cws-taste-hero > img {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 52%;
+}
+
+.cws-taste-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: rgb(24 16 13 / 53%);
+}
+
+.cws-taste-hero-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    min-height: inherit;
+    padding-block: 80px;
+}
+
+.cws-taste-breadcrumb {
+    position: absolute;
+    inset: 24px 0 auto;
+    font-size: 13px;
+}
+
+.cws-taste-breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cws-taste-breadcrumb li + li::before {
+    content: "/";
+    margin-inline-end: 12px;
+}
+
+.cws-city-taste .cws-taste-breadcrumb a {
+    color: inherit;
+    box-shadow: none;
+    text-decoration: underline;
+    text-underline-offset: .18em;
+}
+
+.cws-city-taste .cws-taste-hero h1 {
+    max-width: 570px;
+    font-size: 52px;
+    text-wrap: balance;
+}
+
+.cws-taste-hero-copy p {
+    margin-top: 16px;
+    font-size: clamp(18px, 2vw, 22px);
+}
+
+.cws-taste-section { padding-block: clamp(52px, 6vw, 88px); }
+.cws-taste-food {
+    padding-top: 50px;
+    padding-bottom: 0;
+}
+
+.cws-taste-section-header {
+    max-width: 460px;
+    margin-bottom: clamp(36px, 5.4vw, 80px);
+}
+
+.cws-city-taste .cws-taste-section-header h2 {
+    font-size: 36px;
+}
+
+.cws-taste-section-header p { margin-top: 18px; }
+
+.cws-taste-items {
+    display: grid;
+    gap: clamp(48px, 5vw, 72px);
+}
+
+.cws-taste-carousel {
+    position: relative;
+    --taste-rail-start: max(var(--taste-gutter), calc((100% - 1184px) / 2));
+    --taste-card-medium: 370px;
+    --taste-card-large: 460px;
+    --taste-card-small: 340px;
+}
+
+.cws-taste-viewport {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+}
+
+.cws-taste-viewport::-webkit-scrollbar { display: none; }
+
+.cws-taste-viewport:focus-visible {
+    outline: 2px solid #244761;
+    outline-offset: -3px;
+}
+
+.cws-taste-carousel .cws-taste-items {
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    grid-template-rows: auto 1fr;
+    gap: 0 32px;
+    align-items: start;
+    width: max-content;
+    min-width: 100%;
+    padding-inline: var(--taste-rail-start) max(var(--taste-gutter), 46px);
+    padding-bottom: 18px;
+}
+
+.cws-taste-carousel .cws-taste-section-header {
+    grid-area: 1 / 1;
+    width: var(--taste-card-medium);
+    margin: 0 0 36px;
+}
+
+.cws-taste-item { min-width: 0; margin: 0; }
+
+.cws-taste-carousel .cws-taste-item {
+    grid-row: 1 / span 2;
+    width: var(--taste-card-medium);
+}
+
+.cws-taste-carousel .cws-taste-item:first-of-type { grid-area: 2 / 1; }
+.cws-taste-carousel .cws-taste-item:nth-of-type(4n + 2) { width: var(--taste-card-large); }
+.cws-taste-carousel .cws-taste-item:nth-of-type(4n + 3) { padding-top: clamp(124px, 13vw, 220px); }
+.cws-taste-carousel .cws-taste-item:nth-of-type(4n + 4) { width: var(--taste-card-small); padding-top: 48px; }
+
+.cws-taste-controls {
+    position: absolute;
+    inset: 52% 46px auto;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.cws-taste-controls[hidden] { display: none; }
+
+.cws-city-taste .cws-taste-controls button {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #244761;
+    color: #fff;
+    font: normal 22px/1 "PT Sans", Arial, sans-serif;
+    pointer-events: auto;
+}
+
+.cws-city-taste .cws-taste-controls button:disabled {
+    opacity: .35;
+    cursor: default;
+}
+
+.cws-taste-controls button:focus-visible {
+    outline: 2px solid #244761;
+    outline-offset: 3px;
+}
+
+.cws-taste-item figure { margin: 0; }
+
+.cws-taste-item-copy { margin-top: 20px; }
+.cws-taste-food .cws-taste-item-copy { max-width: 448px; margin-inline: auto; }
+.cws-city-taste .cws-taste-item-copy h3 { font-size: clamp(22px, 2.7vw, 32px); }
+
+.cws-taste-item-copy h3 span {
+    display: inline-block;
+    margin-inline-start: .35em;
+    font-size: .59em;
+    font-weight: 400;
+    letter-spacing: normal;
+    color: var(--cws-text-secondary, #49514d);
+}
+
+.cws-taste-item-copy p { margin-top: 12px; }
+
+.cws-taste-media {
+    aspect-ratio: 1148 / 1000;
+    overflow: hidden;
+    background: #e8e6e3;
+}
+
+.cws-taste-food .cws-taste-media {
+    aspect-ratio: 1;
+    border-radius: 50%;
+    --taste-angle: 15deg;
+}
+
+.cws-taste-food .cws-taste-item:nth-of-type(4n + 2) .cws-taste-media { --taste-angle: -15deg; }
+.cws-taste-food .cws-taste-item:nth-of-type(4n + 3) .cws-taste-media { --taste-angle: 30deg; }
+.cws-taste-food .cws-taste-item:nth-of-type(4n + 4) .cws-taste-media { --taste-angle: -25deg; }
+
+.cws-taste-media > :is(img, video) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cws-taste-media > video {
+    object-fit: contain;
+    background: #191919;
+}
+
+.cws-taste-credits {
+    padding-bottom: 8px;
+    color: var(--cws-text-secondary, #49514d);
+    font-size: 12px;
+}
+
+.cws-taste-credits summary { cursor: pointer; }
+
+.cws-taste-credits ul {
+    margin: 8px 0 0;
+    padding-inline-start: 20px;
+}
+
+.cws-city-taste .cws-taste-credits a {
+    color: inherit;
+    box-shadow: none;
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}
+
+.cws-taste-culture .cws-taste-item {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.cws-taste-culture { padding-bottom: clamp(16px, 2.2vw, 28px); }
+
+.cws-taste-culture .cws-taste-item-copy {
+    max-width: 528px;
+    margin-top: 0;
+}
+
+.cws-taste-culture .cws-taste-item-copy p { font-size: 18px; }
+
+@media (min-width: 768px) and (max-width: 1439px) {
+    .cws-taste-carousel {
+        --taste-card-medium: 280px;
+        --taste-card-large: 400px;
+        --taste-card-small: 280px;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .cws-taste-viewport.is-scrollable { cursor: grab; }
+    .cws-taste-viewport.is-pointer-down { user-select: none; }
+    .cws-taste-viewport.is-dragging { cursor: grabbing; }
+    .cws-taste-viewport img { -webkit-user-drag: none; }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .cws-taste-media img {
+        transform-origin: center;
+        transition: transform 500ms ease;
+    }
+
+    .cws-taste-culture .cws-taste-media:hover img { transform: scale(1.1); }
+
+    .cws-taste-food .cws-taste-media img {
+        transform: rotate(var(--taste-angle)) scale(1);
+        /* Approximate the reference's damped spring without a JS runtime. */
+        transition: transform 850ms cubic-bezier(.22, .78, .26, 1.08);
+        transition-timing-function: linear(0, .14 10%, .4 20%, .65 30%, .85 40%, .97 50%, 1.045 64%, 1.055 72%, 1);
+    }
+
+    .cws-taste-food .cws-taste-viewport:not(.is-dragging) .cws-taste-media:hover img {
+        transform: rotate(0deg) scale(1.1);
+    }
+
+    .cws-taste-viewport.is-dragging .cws-taste-media img { transition: none; }
+}
+
+@media (max-width: 767px) {
+    .cws-taste-hero { min-height: calc(100svh - var(--cws-fixed-header-mobile-height, 49px)); }
+
+    .cws-city-taste .cws-taste-hero h1 { font-size: 36px; }
+    .cws-city-taste .cws-taste-section-header h2 { font-size: 28px; }
+
+    .cws-taste-hero > img {
+        width: 100%;
+        object-position: 63% center;
+    }
+
+    .cws-taste-hero-inner {
+        justify-content: flex-end;
+        padding-block: 110px 76px;
+    }
+
+    .cws-taste-culture .cws-taste-item { grid-template-columns: minmax(0, 1fr); }
+
+    .cws-taste-carousel {
+        --taste-card-medium: min(75vw, 330px);
+        --taste-card-large: var(--taste-card-medium);
+        --taste-card-small: var(--taste-card-medium);
+    }
+
+    .cws-taste-carousel .cws-taste-items {
+        column-gap: 24px;
+        padding-inline-end: var(--taste-gutter);
+    }
+
+    .cws-taste-carousel .cws-taste-item {
+        grid-row: 2;
+    }
+
+    .cws-taste-carousel .cws-taste-item:nth-of-type(n) { padding-top: 0; }
+    .cws-taste-controls { display: none; }
+}

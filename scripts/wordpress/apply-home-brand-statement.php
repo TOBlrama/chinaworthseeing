@@ -114,9 +114,9 @@ $brand_css = <<<'CSS'
 	justify-content: center;
 	min-height: 48px;
 	padding: 12px 30px;
-	border: 1px solid var(--cws-green, #315f52);
+	border: 1px solid var(--cws-green, #244761);
 	border-radius: 999px;
-	background: var(--cws-green, #315f52);
+	background: var(--cws-green, #244761);
 	box-shadow: none;
 	color: #fff;
 	font-size: 15px;
@@ -133,7 +133,7 @@ $brand_css = <<<'CSS'
 }
 
 .home .cws-brand-statement__button .wp-block-button__link:focus-visible {
-	outline: 2px solid var(--cws-green, #315f52);
+	outline: 2px solid var(--cws-green, #244761);
 	outline-offset: 4px;
 }
 

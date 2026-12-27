@@ -30,7 +30,7 @@
 	--cws-contact-muted: #68706b;
 	--cws-contact-panel: #f2f1ee;
 	--cws-contact-paper: #fff;
-	--cws-contact-green: #315f52;
+	--cws-contact-green: #244761;
 	--cws-contact-green-dark: #274c42;
 	--cws-contact-line: #d8d9d4;
 	box-sizing: border-box;
@@ -258,7 +258,7 @@
 .cws-enquiry-layout__form textarea:focus,
 .cws-enquiry-layout__form .choices.is-focused .choices__inner {
 	border-color: var(--cws-contact-green);
-	box-shadow: 0 0 0 2px rgba(49, 95, 82, .16);
+	box-shadow: 0 0 0 2px rgba(36, 71, 97, .16);
 	outline: 0;
 }
 

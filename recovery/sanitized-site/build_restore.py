@@ -10,11 +10,11 @@ def rows(table, where='1'):
     return [dict(r) for r in db.execute('SELECT * FROM wp_' + table + ' WHERE ' + where)]
 
 # Only public content and presentation settings: never users, enquiries or credentials.
-posts = rows('posts', "post_type IN ('page','attachment','nav_menu_item','custom_css','wp_global_styles','wp_navigation','wp_template') AND post_status IN ('publish','inherit')")
+from public_content import select_public_posts
+posts = select_public_posts(rows('posts'))
 ids = {p['ID'] for p in posts}
 for p in posts:
     p['post_author'] = 0
-    p['post_password'] = ''
     p['comment_count'] = 0
 data = {'posts': posts}
 data['postmeta'] = [r for r in rows('postmeta') if r['post_id'] in ids and r['meta_key'] not in ('_edit_lock','_edit_last','_customize_changeset_uuid')]
@@ -85,6 +85,8 @@ for i,batch in enumerate(packs,1):
     manifest[name]={'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'files':{p.relative_to(SOURCE).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in batch}}
     print(name,len(batch),path.stat().st_size)
 plug=BASE/'cws-restore'; plug.mkdir(exist_ok=True)
+# Always package the reviewed implementation, not a stale staging copy.
+(plug/'restore.php').write_bytes((BASE/'tool-source/restore.php').read_bytes())
 for name,obj in [('payload',data),('manifest',manifest)]:
     encoded=base64.b64encode(json.dumps(obj,ensure_ascii=False,separators=(',',':')).encode()).decode()
     (plug/(name+'.php')).write_text("<?php\ndefined('ABSPATH') || exit;\nreturn json_decode(base64_decode('"+encoded+"'), true);\n",encoding='utf-8')

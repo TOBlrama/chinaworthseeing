@@ -1,0 +1,142 @@
+.cws-monthly-guide .cws-month-hero.alignfull {
+    --month-hero-gutter: 0px;
+    --month-hero-top: calc(var(--cws-fixed-header-height, 55px) + var(--wp-admin--admin-bar--height, 0px));
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    width: calc(100% + 2 * var(--month-hero-gutter));
+    margin: 0 calc(-1 * var(--month-hero-gutter));
+    height: calc(100vh - var(--month-hero-top));
+    height: calc(100dvh - var(--month-hero-top));
+    overflow: hidden;
+    background: #233e36;
+    color: #fff;
+}
+
+.cws-month-hero::before,
+.cws-month-hero .cws-month-hero__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+}
+
+.cws-month-hero::before {
+    z-index: -1;
+    content: "";
+    background: linear-gradient(180deg, rgba(0, 0, 0, .44), transparent 25%, transparent 77%, rgba(0, 0, 0, .29)),
+        rgb(0 0 0 / var(--month-hero-shade, .25));
+}
+
+.cws-month-hero .cws-month-hero__image {
+    z-index: -2;
+    display: block;
+    object-fit: cover;
+    object-position: var(--month-hero-position, 50% 50%);
+    color: transparent;
+}
+
+.cws-month-hero .cws-month-hero__image[hidden] { display: none; }
+
+.cws-monthly-guide .cws-month-hero__title {
+    margin: 0;
+    padding-inline: 5%;
+    color: #fff;
+    font: italic 400 clamp(4rem, 6vw, 5.5rem)/1.08 Georgia, serif;
+    letter-spacing: -.025em;
+    text-align: center;
+    text-wrap: balance;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, .55);
+}
+
+.cws-month-hero__breadcrumb {
+    position: absolute;
+    inset-block-start: clamp(10px, 2.5vh, 24px);
+    width: min(calc((100% - 2 * var(--month-hero-gutter)) * .9), 1190px);
+    color: inherit;
+    font-size: .875rem;
+    text-shadow: 0 1px 4px #000;
+}
+
+.cws-month-hero__breadcrumb ol {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 .6em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cws-month-hero__breadcrumb li + li::before {
+    content: "";
+    display: inline-block;
+    width: .38em;
+    height: .38em;
+    margin-inline: .1em .7em;
+    border-block-start: 1px solid;
+    border-inline-end: 1px solid;
+    transform: translateY(-.1em) rotate(45deg);
+}
+
+.cws-month-hero__breadcrumb a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
+.cws-month-hero a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1024px) {
+    .cws-monthly-guide .cws-month-hero__title {
+        font-size: clamp(3rem, 6.4vw, 4rem);
+    }
+}
+
+@media (max-width: 760px) {
+    .cws-month-hero .cws-month-hero__image {
+        object-position: var(--month-hero-mobile-position, var(--month-hero-position));
+    }
+    .cws-monthly-guide .cws-month-hero__title {
+        font-size: clamp(2.25rem, 9.8vw, 3rem);
+    }
+    .cws-month-hero__breadcrumb {
+        font-size: .8125rem;
+    }
+}
+
+/* Hever/Varia pads the main column by 16px on either side below 560px. */
+@media (max-width: 559.98px) {
+    .cws-monthly-page .cws-monthly-guide .cws-month-hero.alignfull {
+        --month-hero-gutter: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .cws-month-hero .cws-month-hero__image.is-loaded {
+        animation: cws-month-hero-fade 950ms ease-out both, cws-month-hero-zoom 2200ms ease-out both;
+    }
+    .cws-monthly-guide .cws-month-hero__title {
+        animation: cws-month-hero-title 700ms ease-out 250ms both;
+    }
+}
+
+@keyframes cws-month-hero-fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes cws-month-hero-zoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
+}
+
+@keyframes cws-month-hero-title {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

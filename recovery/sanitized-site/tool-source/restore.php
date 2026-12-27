@@ -9,6 +9,14 @@ defined('ABSPATH') || exit;
 function cws_restore_data() { return require __DIR__ . '/payload.php'; }
 function cws_restore_manifest() { return require __DIR__ . '/manifest.php'; }
 function cws_restore_error($message) { throw new RuntimeException($message); }
+function cws_restore_require_empty_tables($tables) {
+    global $wpdb;
+    foreach ($tables as $suffix) {
+        $count = $wpdb->get_var('SELECT COUNT(*) FROM `'.$wpdb->prefix.$suffix.'`');
+        if ($count === null || $wpdb->last_error) cws_restore_error('Cannot inspect target table: '.$suffix);
+        if ((int)$count !== 0) cws_restore_error('Target table is not empty: '.$suffix.'. Use a disposable fresh installation and review/remove sample content and dependency defaults before retrying. No existing rows will be overwritten.');
+    }
+}
 function cws_restore_rewrite($value) {
     if (is_array($value)) {
         foreach ($value as $key => $item) $value[$key] = cws_restore_rewrite($item);
@@ -80,30 +88,29 @@ function cws_restore_content() {
         $table=$wpdb->prefix.$suffix;
         if ($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s',$wpdb->esc_like($table))) !== $table) cws_restore_error('Required table missing: '.$suffix);
     }
+    // Enforce this on every attempt, including retries with a saved snapshot.
+    // Dependency activation can create demo records: never assume these are disposable.
+    cws_restore_require_empty_tables(array_merge($tables, ['fluentform_submissions']));
     // Retain the empty installation's affected content/settings in a private DB option.
     // Never replace users, authentication, mail credentials or existing enquiry records.
     if (!get_option('cws_restore_before')) {
-        if ((int)$wpdb->get_var("SELECT COUNT(*) FROM {$wpdb->posts} WHERE post_type='page' AND post_status='publish'")>3) cws_restore_error('Target is no longer an empty installation.');
-        if ((int)$wpdb->get_var("SELECT COUNT(*) FROM {$wpdb->prefix}fluentform_submissions")>0) cws_restore_error('Target contains enquiries; review before import.');
         $backup=['tables'=>[],'options'=>[]];
         foreach($tables as $suffix) $backup['tables'][$suffix]=$wpdb->get_results('SELECT * FROM `'.$wpdb->prefix.$suffix.'`',ARRAY_A);
         foreach($data['options'] as $opt) $backup['options'][$opt['option_name']]=get_option($opt['option_name']);
         foreach(['stylesheet','template','blog_public','upload_path','upload_url_path'] as $key) $backup['options'][$key]=get_option($key);
         if (!add_option('cws_restore_before',$backup,'',false)) cws_restore_error('Could not save rollback snapshot.');
     }
-    $wpdb->query('START TRANSACTION');
+    if ($wpdb->query('START TRANSACTION') === false) cws_restore_error('Cannot start import transaction.');
     try {
-        // Preserve installation sample content as drafts, with its original data in the snapshot.
-        $wpdb->query("UPDATE {$wpdb->posts} SET post_status='draft' WHERE post_type IN ('post','page') AND post_status='publish'");
         foreach($tables as $suffix) {
             foreach($data[$suffix] as $row) {
                 $row=cws_restore_rewrite($row);
                 if ($suffix==='posts') $row['post_author']=get_current_user_id();
                 if ($suffix==='fluentform_forms') $row['created_by']=get_current_user_id();
-                if ($wpdb->replace($wpdb->prefix.$suffix,$row)===false) cws_restore_error('Import failed in '.$suffix.': '.$wpdb->last_error);
+                if ($wpdb->insert($wpdb->prefix.$suffix,$row)===false) cws_restore_error('Import failed in '.$suffix.': '.$wpdb->last_error);
             }
         }
-        $wpdb->query('COMMIT');
+        if ($wpdb->query('COMMIT') === false) cws_restore_error('Cannot commit import transaction.');
     } catch (Throwable $e) { $wpdb->query('ROLLBACK'); throw $e; }
     switch_theme('hever-wpcom');
     foreach($data['options'] as $opt) update_option($opt['option_name'],maybe_unserialize(cws_restore_rewrite($opt['option_value'])));
@@ -133,6 +140,7 @@ function cws_restore_page() {
         } catch(Throwable $e) { echo '<div class="notice notice-error"><p>'.esc_html($e->getMessage()).'</p></div>'; }
     }
     echo '<p>Only reviewed public website files and content. Existing administrator is preserved.</p>';
+    echo '<p>Content import requires empty destination content tables, including sample pages, media, taxonomy and plugin demo records. Dependency activation may create defaults. Use a disposable new site and review those records before removal; this tool will not delete or overwrite them for you.</p>';
     echo '<p>Upload limit: '.esc_html(ini_get('upload_max_filesize')).'; POST limit: '.esc_html(ini_get('post_max_size')).'; ZipArchive: '.(class_exists('ZipArchive')?'available':'unavailable').'</p>';
     echo '<h2>File packs</h2><ul>';
     $done=get_option('cws_restore_packs',[]);

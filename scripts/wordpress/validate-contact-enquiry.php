@@ -90,8 +90,8 @@ $result = array(
 		'url'                   => $contact ? get_permalink( $contact ) : '',
 		'managed_marker'        => false !== strpos( $contact_html, 'cws-managed-contact-enquiry-v1' ),
 		'fluentform_shortcode'  => $form ? false !== strpos( $contact_html, '[fluentform id="' . (int) $form->id . '"]' ) : false,
-		'privacy_link_present'  => $privacy ? false !== strpos( $form ? (string) $form->form_fields : '', get_permalink( $privacy ) ) : false,
-		'privacy_link_bold'     => false !== strpos( $form ? (string) $form->form_fields : '', '<strong><a href=' ),
+		'privacy_link_present'  => $privacy ? false !== strpos( $rendered_form, 'href="' . esc_url( get_permalink( $privacy ) ) . '"' ) : false,
+		'privacy_link_bold'     => false !== strpos( $rendered_form, '<strong><a href=' ),
 		'privacy_link_underlined_by_css' => file_exists( WPMU_PLUGIN_DIR . '/assets/cws-contact-enquiry.css' )
 			&& false !== strpos( (string) file_get_contents( WPMU_PLUGIN_DIR . '/assets/cws-contact-enquiry.css' ), '.cws-privacy-note a' ),
 		'is_not_posts_page'     => $contact ? (int) get_option( 'page_for_posts' ) !== (int) $contact->ID : false,
@@ -103,7 +103,7 @@ $result = array(
 		'is_wordpress_policy' => $privacy ? (int) get_option( 'wp_page_for_privacy_policy' ) === (int) $privacy->ID : false,
 		'operator_present'   => false !== strpos( $privacy_html, 'operated by Yixiang Sheng' ),
 		'email_present'      => false !== strpos( $privacy_html, 'felixsheng27@gmail.com' ),
-		'updated_date'       => false !== strpos( $privacy_html, '12 August 2026' ),
+		'updated_date'       => 1 === preg_match( '/Last updated:\s*\d{1,2}\s+[A-Za-z]+\s+\d{4}/', $privacy_html ),
 	),
 	'form' => array(
 		'id'                     => $form ? (int) $form->id : 0,

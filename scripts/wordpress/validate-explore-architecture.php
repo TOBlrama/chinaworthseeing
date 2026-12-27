@@ -23,8 +23,6 @@ $paths = array(
 	'experiences/flavours-of-china',
 	'plan-your-trip',
 	'plan-your-trip/first-time-in-china',
-	'plan-your-trip/when-to-visit',
-	'plan-your-trip/getting-around',
 	'plan-your-trip/payments-apps',
 	'plan-your-trip/entry-visa',
 );

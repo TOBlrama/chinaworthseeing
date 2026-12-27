@@ -1,0 +1,13 @@
+.cwsu-admin { --blue:#244761 }
+.cwsu-admin h1 { color:var(--blue); font-weight:600; margin:14px 0 }
+.cwsu-metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(148px,1fr)); gap:12px }
+.cwsu-metrics div { padding:20px; background:white; border:1px solid #dce3ea; border-radius:10px }
+.cwsu-metrics strong { display:block; color:var(--blue); font-size:30px; line-height:1.2; margin-top:10px }
+.cwsu-admin .nav-tab-wrapper { margin:18px 0 }
+.cwsu-admin .cwsu-search { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:14px }
+.cwsu-scroll { overflow-x:auto; border-radius:6px }
+.cwsu-scroll td { vertical-align:middle; overflow-wrap:anywhere; min-width:45px; max-width:260px }
+.cwsu-scroll th { white-space:nowrap }
+.cwsu-admin .cwsu-avatar { display:inline-grid; width:34px; height:34px; place-items:center; background:#244761; border-radius:50%; color:white; overflow:hidden }
+.cwsu-admin .cwsu-avatar img { width:100% }
+.cwsu-admin .page-numbers { padding:6px; font-size:15px }

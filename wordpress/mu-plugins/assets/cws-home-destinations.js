@@ -56,13 +56,10 @@
         return;
       }
 
-      event.preventDefault();
       dragging = true;
       moved = false;
       startX = event.clientX;
       startScrollLeft = track.scrollLeft;
-      track.classList.add('is-dragging');
-      track.setPointerCapture(event.pointerId);
     });
 
     track.addEventListener('pointermove', (event) => {
@@ -71,7 +68,14 @@
       }
 
       const distance = event.clientX - startX;
-      moved = moved || Math.abs(distance) > 5;
+      if (!moved && Math.abs(distance) <= 5) {
+        return;
+      }
+      moved = true;
+      if (!track.hasPointerCapture(event.pointerId)) {
+        track.setPointerCapture(event.pointerId);
+        track.classList.add('is-dragging');
+      }
       track.scrollLeft = startScrollLeft - distance;
     });
 
@@ -88,8 +92,11 @@
       }
     };
 
-    track.addEventListener('pointerup', finishDragging);
-    track.addEventListener('pointercancel', finishDragging);
+    window.addEventListener('pointerup', finishDragging);
+    window.addEventListener('pointercancel', (event) => {
+      finishDragging(event);
+      moved = false;
+    });
 
     track.addEventListener(
       'click',

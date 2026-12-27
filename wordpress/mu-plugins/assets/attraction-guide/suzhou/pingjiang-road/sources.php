@@ -1,0 +1,33 @@
+<?php
+if (!defined('ABSPATH')) { exit; }
+
+return [
+    ['Suzhou municipal government · Historic neighbourhood, public access and contact details', 'https://english.suzhou.gov.cn/szsenglish/sz4ajjq/201911/39c24a78b929414cb00a80f1ec75865f.shtml'],
+    ['Suzhou Tourism Bureau · Free public access', 'https://wglj.suzhou.gov.cn/szwhgdhlyj/yeguang/202609/6c53b9280cd0407b8f63587be1e09afc.shtml'],
+    ['Suzhou Water Affairs Bureau · Canal layout and Grand Canal heritage', 'https://water.suzhou.gov.cn/slj/gsq/202512/f62cb034b64749a780f78ca7a50f824a.shtml'],
+    ['UNESCO · The Grand Canal', 'https://whc.unesco.org/en/list/1443/'],
+    ['Suzhou local gazetteer · The old map and the lanes of Pingjiang', 'https://dfzb.suzhou.gov.cn/dfzb/szdq/202612/e531580d364f4cff87a9abb1207e7634.shtml'],
+    ['Suzhou Development and Reform Commission · Street length and approach from Xiangmen', 'https://fg.suzhou.gov.cn/szfgw/szlj/jump_article.shtml'],
+    ['Suzhou local gazetteer · Wang family charitable estate', 'https://dfzb.suzhou.gov.cn/dfzb/szdq/202405/4dedac83796e451ca21c8d631c8e712e.shtml'],
+    ['Suzhou Gardens Bureau · Quanjin Guild Hall and the historic opera stage', 'https://ylj.suzhou.gov.cn/szsylj/ylml/201912/023ecb40b7d04222bb762d52331e5777.shtml'],
+    ['Suzhou municipal government · History of the Pingtan Museum', 'https://english.suzhou.gov.cn/szsenglish/ptbwg/201611/df39f0899698425e9d8cc8f40f6b3a11.shtml'],
+    ['Suzhou Opera Museum · Regular opening hours and last entry', 'https://wglj.suzhou.gov.cn/szwhgdhlyj/hdxx/202409/e8a1594e70774b499c3ee1a384b5df2c.shtml'],
+    ['Suzhou Tourism Bureau · Museum addresses and Kunqu summer evenings', 'https://wglj.suzhou.gov.cn/szwhgdhlyj/yebo/202609/5fb56a4bf90d4282912d27ea2b594500.shtml'],
+    ['Suzhou municipal government · Free admission to the two opera museums', 'https://www.suzhou.gov.cn/szsrmzf/bmwj/202502/69c1ccce20a84cb3a31eeb8252780966.shtml'],
+    ['Suzhou municipal government · Walk-up entry and holiday museum hours', 'https://www.suzhou.gov.cn/szsrmzf/mszx/202611/04a345848e24428d9887f7ec453ceeee.shtml'],
+    ['Suzhou Tourism Consultation Centre · English boat route, hours, fare and boarding points', 'https://visitsz.wglj.suzhou.com.cn/en/news-detail.aspx?id=1974'],
+    ['Suzhou Tourism Consultation Centre · 2026 holiday boat service and fare', 'https://visitsz.wglj.suzhou.com.cn/news-detail.aspx?id=2782'],
+    ['Suzhou municipal government · Weather-related suspension notices', 'https://www.suzhou.gov.cn/szsrmzf/mszx/202607/c0869b6fdab44baabe3bf56f16bb64e5.shtml'],
+    ['Suzhou Railway Station visitor guide · Line 1 and Xiangmen Exit 3', 'https://www.suzhou.gov.cn/szsrmzf/mszx/202604/568a4eac0636443c968cfc195b9a3e29.shtml'],
+    ['Suzhou Metro · Line 6 and Xuanqiaoxiang Exit 2', 'https://www.suzhou.gov.cn/678ktzt/gdjtgzdt/202407/cff057bec92345f1886867fe4b64b494.shtml'],
+    ['OpenStreetMap · Pingjiang Road and canal-side arrival points', 'https://www.openstreetmap.org/#map=16/31.3163/120.6291'],
+    ['OpenStreetMap · Xiangmen station', 'https://www.openstreetmap.org/node/2099903865'],
+    ['OpenStreetMap · Xuanqiaoxiang station', 'https://www.openstreetmap.org/node/6172569931'],
+    ['OpenStreetMap · Guanqian Street city centre reference', 'https://www.openstreetmap.org/node/1806843658'],
+    ['Suzhou municipal government · Lunar New Year crowds', 'https://www.suzhou.gov.cn/szsrmzf/dstx/202602/b9162a0da7884dbb9e210ee389050e11.shtml'],
+    ['Suzhou municipal government · Labour Day visitors', 'https://www.suzhou.gov.cn/szsrmzf/tpxw/202605/ff83f3d2ec9348c6b8ebb5dfb2abc438.shtml'],
+    ['Suzhou municipal government · National Day market', 'https://www.suzhou.gov.cn/szsrmzf/tpxw/202610/58a2364be39a4732a076102e7108eead.shtml'],
+    ['Suzhou municipal government · Climate and seasonal rainfall', 'https://www.suzhou.gov.cn/szsrmzf/gbzfwj/202207/221456b615f2469cade9021262ac44cb.shtml'],
+    ['Suzhou City Management Bureau · Toilet access in the historic district', 'https://cgj.suzhou.gov.cn/srsz/mtgz/202611/e5ca4b7f78594769ac2decb45899071e.shtml'],
+    ['Trip.com · Suggested visit duration and optional experiences', 'https://www.trip.com/things-to-do/attraction/pingjiang-road-87769/'],
+];

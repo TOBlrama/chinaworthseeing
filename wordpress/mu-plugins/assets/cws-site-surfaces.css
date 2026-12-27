@@ -1,0 +1,28 @@
+#masthead.site-header,
+.home .entry-content :is(.cws-what-we-do, .cws-why-travel) {
+    background-color: #f8fafe;
+}
+
+.home .entry-content :is(.cws-why-card, .cws-destinations) {
+    background-color: #fff;
+}
+
+.home #explore-china-city-by-city {
+    scroll-margin-top: calc(var(--cws-fixed-header-height, 55px) + 3rem);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html:has(.home #explore-china-city-by-city:target) {
+        scroll-behavior: smooth;
+    }
+}
+
+#masthead .main-navigation .cws-mega-menu > .sub-menu {
+    background-color: #fff !important;
+}
+
+@media (max-width: 782px) {
+    #masthead .main-menu-container:has(> .main-menu > .cws-mega-menu.is-open) {
+        background-color: #fff;
+    }
+}

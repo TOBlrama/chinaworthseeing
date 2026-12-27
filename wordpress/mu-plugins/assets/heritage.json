@@ -1,0 +1,17 @@
+{
+  "beijing/forbidden-city": ["palaces", "Walk through the grand ceremonial halls to the quieter courtyards where emperors lived."],
+  "xian/terracotta-army": ["archaeology", "Look closely at the rows of clay soldiers in Pit 1. How many different hairstyles can you spot?"],
+  "shanghai/yu-garden": ["palaces", "Trace the dragon along the garden wall, then cross the pond to the covered walkways."],
+  "beijing/great-wall": ["walls", "Compare six stretches of the Great Wall, from forested ridges to lakeside watchtowers."],
+  "hangzhou/lingyin-temple": ["temples", "Pass the cliff carvings at Feilai Peak on your way to the temple’s hillside halls."],
+  "suzhou/pingjiang-road": ["streets", "Follow the canal past whitewashed houses and cross a stone bridge into the old lanes."],
+  "xian/city-wall": ["walls", "Climb the ramparts at Yongning Gate for a view over the tiled roofs of old Xi’an."],
+  "guilin/jingjiang-princes-city": ["palaces", "Explore the walled palace grounds at the foot of Solitary Beauty Peak before tackling the stone steps.", "靖江王城"],
+  "shanghai/the-bund": ["streets", "Walk the riverfront to see the old Customs House and the stone façades of Shanghai’s former banks."],
+  "suzhou/humble-administrators-garden": ["palaces", "Cross covered bridges between lotus ponds and garden halls in Suzhou’s largest classical garden."],
+  "xian/giant-wild-goose-pagoda": ["temples", "Discover how a monk’s journey to India brought Buddhist texts to this seven-storey pagoda."],
+  "beijing/summer-palace": ["palaces", "Look up at the paintings along the Long Corridor, then climb Longevity Hill for views of Kunming Lake."],
+  "shanghai/wukang-road": ["streets", "Start at the pointed corner of Wukang Mansion and follow the plane trees past historic garden houses."],
+  "xian/great-mosque": ["temples", "Step away from the market lanes to explore the timber halls and stone inscriptions of a working mosque.", "西安清真大寺"],
+  "suzhou/master-of-the-nets-garden": ["palaces", "Look through the lattice windows to see how each pavilion frames a different view of the pond."]
+}
